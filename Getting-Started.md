@@ -1,19 +1,27 @@
 - Assigned to Mia
 
-Getting Started with using the tool 
 
-- opening the tool 
+# Get Started with Tool Name 
 
-- screenshots 
+- opening the tool, selecting a template
+- saving
+- publishing
 
-- saving 
 
-- publishing 
+## Choose How Data is Collected 
 
-Report Customization 
+- Plugins, which ones available that come out of the box, descriptions, and how they reduce manual processes
 
-Plugins 
-- Which ones available that come out of the box, descriptions, and how they reduce manual processes  
+
+## Choose What Data is Used
+
+- JSON format 
+
+## Choose How Data is Expressed 
+- PDF, emailed etc. 
+
+
+# Customize Your Reports 
 
 - Property fields that should be customized (Intel Req, Feedback) 
 
