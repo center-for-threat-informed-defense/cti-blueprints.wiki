@@ -10,7 +10,7 @@
 - saving
 - publishing
 
-
+note: call out somewhere recommendation to run on a centralized server vs. locally. Report # 
 ## Choose How Data is Collected 
 
 - Plugins, which ones available that come out of the box, descriptions, and how they reduce manual processes
