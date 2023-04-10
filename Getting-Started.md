@@ -1,15 +1,19 @@
 - Assigned to Mia
 
-Getting Started 
+Getting Started with using the tool 
 
-opening the tool 
+- opening the tool 
 
-screenshots 
+- screenshots 
 
-saving 
+- saving 
 
-publishing 
+- publishing 
 
-using plugins 
+Report Customization 
 
-if you want to help create plugins
+Plugins 
+- Which ones available that come out of the box, descriptions, and how they reduce manual processes  
+
+- Property fields that should be customized (Intel Req, Feedback) 
+
