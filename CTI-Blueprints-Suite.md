@@ -19,7 +19,7 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 
 * The **D3FEND Plugin** creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
 
-* The **Intelligence Requirements Plugin **  provides the ability to store or recall your team's intelligence requirements from a specified location. This creates a dynamic list for the analyst to choose from as they include the requirements the report is supposed to address, supporting consistency in reporting. 
+* The **Intelligence Requirements Plugin**  provides the ability to store or recall your team's intelligence requirements from a specified location. This creates a dynamic list for the analyst to choose from as they include the requirements the report is supposed to address, supporting consistency in reporting. 
 
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
