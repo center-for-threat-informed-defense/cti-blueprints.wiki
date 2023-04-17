@@ -26,7 +26,7 @@ The tool, with its multiple plugins, enables an analyst to produce a single repo
 
 Here are a few ways for you to learn more and get started with CTI Blueprints. 
 
-1. ==Review the templates==
+1. <mark>Review the templates</mark>
 2. Review the sample reports 
 3. Build your own report using the tool 
 4. Tell us what you think 
