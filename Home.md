@@ -26,10 +26,10 @@ The tool, with its multiple plugins, enables an analyst to produce a single repo
 
 Here are a few ways for you to learn more and get started with CTI Blueprints. 
 
-1. <mark>Review the templates</mark>
-2. Review the sample reports 
-3. Build your own report using the tool 
-4. Tell us what you think 
-5. Spread the word! 
+1. **Review the templates.** The templates provide prescriptive guidance to aid analysts in creating actionable reports for specific audiences. 
+2. **Review the sample reports.** Each template has an accompanying sample report to demonstrate how the published report could look. 
+3. **Generate and publish your own reports.** The CTI Blueprints Authoring Tool is a user-friendly interface that allows analysts to fill out a template Suite of tools allows analysts to generate both machine and human-readable assets and reduce manual processes and human error. 
+4. **Tell us what you think.** Find us [on LinkedIn](https://www.linkedin.com/showcase/center-for-threat-informed-defense/) or email us at ctid@mitre-engenuity.org and let us know how you're using CTI Blueprints and what ideas you have to improve it. 
+5. **Spread the word!** 
 
 
