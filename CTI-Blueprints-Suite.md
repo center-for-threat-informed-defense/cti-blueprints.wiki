@@ -13,15 +13,15 @@ When you first open the CTI Authoring Tool, you will see the SplashPage, which w
 
 You can choose to enter the data in manually or leverage one of our out-of-the-box plugins to save time and reduce human error. Here are our currently available plugins: 
 
-### **ATT&CK Auto-Suggest Plugin** This plugin provides auto-suggest on the MITRE ATT&CK framework drop-downs. This eliminates the need to scroll through long lists of TTPs. 
+* The **ATT&CK Auto-Suggest Plugin** provides auto-suggest on the MITRE ATT&CK framework drop-downs. This eliminates the need to scroll through long lists of TTPs. 
 
-### **Attack Flow Plugin** This plugin allows you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, which can be time-consuming to fill out. 
+* **Attack Flow Plugin** This plugin allows you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, which can be time-consuming to fill out. 
 
-### **D3FEND Plugin** This plugin creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
+* **D3FEND Plugin** This plugin creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
 
-### **Intelligence Requirements Plugin ** This plugin provides the ability to store or recall your team's intelligence requirements from a specified location. This creates a dynamic list for the analyst to choose from as they include the requirements the report is supposed to address, supporting consistency in reporting. 
+* **Intelligence Requirements Plugin ** This plugin provides the ability to store or recall your team's intelligence requirements from a specified location. This creates a dynamic list for the analyst to choose from as they include the requirements the report is supposed to address, supporting consistency in reporting. 
 
-### **CSV Upload Plugin** This plugin allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
+*  **CSV Upload Plugin** This plugin allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
 Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment.  
 
