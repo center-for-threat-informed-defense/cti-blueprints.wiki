@@ -4,7 +4,7 @@
 
 # Who is CTI Blueprints For? 
 
-This project is targeted at any CTI team seeking to build actionable reports and automate manual processes. We designed this project with the understanding that CTI teams have different resources, and their customers have different requirements. Our templates and tools are highly customizable for your needs while still supporting standardization of intelligence report content and sharing. 
+This project is targeted at any CTI team seeking to build actionable reports and/or automate manual processes. We designed this project with the understanding that CTI teams have different resources, and their customers have different requirements. Our templates and tools are highly customizable for your needs while still supporting the standardization of intelligence report content and sharing. Our templates support a variety of CTI customers, including SOC analysts, Threat Hunt, Red Team/Purple Team, and Executive audiences. 
 
 # Use Cases 
 
