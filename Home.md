@@ -20,7 +20,24 @@ Bringing new members of the team up to speed quickly, reducing the likelihood of
 
 ## Targeted Dissemination 
 
-The tool, with its multiple plugins, enables an analyst to produce a single report that upon publication, can create a machine-readable JSON that can be automatically ingested into defensive systems and knowledge management systems. This reduces the amount of time required of analysts to maintain systems and deal with cleaning the data, freeing them up to focus on analysis and producing high impact reports.  
+The tool, with its multiple plugins, enables an analyst to produce a single report that upon publication, can create a machine-readable JSON that can be automatically ingested into defensive systems and knowledge management systems. This reduces the amount of time required of analysts to maintain systems and deal with cleaning the data, freeing them up to focus on analysis and producing high impact reports. 
+
+# Project Goals 
+
+CTI Blueprints aims to accomplish the following goals as the project continues to expand and develop:
+
+## Advance the quality and standardization of CTI reporting 
+
+
+## Further analytic rigor in the CTI community 
+It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference) Through this project, we sought to bake basic analytic tradecraft into the templates so that it becomes muscle memory and enables higher quality reporting. We did....
+
+
+## Make it easier to consume and share CTI 
+
+## Reduce manual processes in report building 
+
+## Support increased integration between CTI teams and their stakeholders to enable better outcomes 
 
 # Get Started
 
