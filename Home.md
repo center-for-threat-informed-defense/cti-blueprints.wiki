@@ -24,7 +24,7 @@ The tool, with its multiple plugins, enables an analyst to produce a single repo
 
 # Project Goals 
 
-CTI Blueprints aims to accomplish the following goals as the project continues to expand and develop:
+CTI Blueprints aims to accomplish the following goals:
 
 ## Advance the quality and standardization of CTI reporting 
 
