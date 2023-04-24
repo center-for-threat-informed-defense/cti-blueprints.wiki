@@ -1,10 +1,11 @@
 # Introduction
 
-- Couple Paragraphs introducing CTI BP concepts (Patrick)
+CTI Blueprints is a free suite of templates and tools that helps Cyber Threat Intelligence (CTI) analysts create high-quality, actionable reports more consistently and efficiently. CTI analysts face many challenges in creating consistent, useful reports, including time and resource constraints, lack of analytic training and guidance, and lack of feedback from customers on what works. This project provides a set of solutions that increase the operational relevance of reports through a standardized set of templates that help analysts answer specific analytic questions for common cyber security use cases, sample reports that demonstrate best practices for each type of report, and a set of tools for publishing both human and machine-readable reports.   
+
 
 # Who is CTI Blueprints For? 
 
-This project is targeted at any CTI team seeking to build actionable reports and/or automate manual processes. We designed this project with the understanding that CTI teams have different resources, and their customers have different requirements. Our templates and tools are highly customizable for your needs while still supporting the standardization of intelligence report content and sharing. Each of our templates is designed to be actionable for specific CTI customers, SOC analysts, Threat Hunt, Red Team/Purple Team, and Executive audiences. 
+This project is targeted at any CTI team seeking to build actionable reports and/or automate manual processes. We designed this project with the understanding that CTI teams have different resources, and their customers have different requirements. Our templates and tools are customizable for your needs while still supporting the standardization of intelligence report content and sharing. Each of our templates is designed to be actionable for specific CTI customers, SOC analysts, Threat Hunt, Red Team/Purple Team, and Executive audiences. 
 
 # Use Cases 
 
@@ -24,7 +25,7 @@ The tool, with its multiple plugins, enables an analyst to produce a single repo
 
 # Project Goals 
 
-CTI Blueprints aims to accomplish the following goals over the long-term:
+Through this project, we hope to foster the following over the long-term:
 
 ## Advance the quality and standardization of CTI reporting 
 
