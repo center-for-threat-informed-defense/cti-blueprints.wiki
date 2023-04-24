@@ -33,10 +33,15 @@ Currently, CTI is produced with different data, in different formats, and of var
 ## Further analytic rigor in the CTI community 
 It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference to Oosthoek and Doerr) Through this project, we sought to encourage basic analytic tradecraft in the templates to enable higher quality reporting. 
 
-The Intelligence Requirements field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. 
+The **Intelligence Requirements** field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. 
+ 
+  *Note* This field does not contain specific guidance, as it needs to be customized by individual teams. 
 
-and address implications to make the report actionable for that audience. work with their customers to generate a set of Intelligence Requirements, or questions that the CTI analysts need to answer, to ensure that their CTI reports are ac. By mapping Intelligence Requirements to  to ensure that the CTI report is actionable for that audience. The analysts can 
+The **Feedback** field encourages CTI analysts to 
 
+  *Note* The templates suggest a 
+
+The **Probability** matrix 
 
 planning with CTI customers toThe templates have a section to list Intelligence Requirements, and we recommend that analysts work with their customers to generate a set of Intelligence Requirements to ensure that the CTI report is actionable for that audience. 
 Intelligence Requirements, Feedback, and Probability, data sources, demonstrate customer relevance 
@@ -46,7 +51,7 @@ Intelligence Requirements, Feedback, and Probability, data sources, demonstrate 
 
 ## Reduce manual processes in report building 
 
-## Support increased integration between CTI teams and their stakeholders to enable better outcomes 
+## Support increased integration between CTI teams and their stakeholders to enable better outcomes. eliminate silos 
 
 # Get Started
 
