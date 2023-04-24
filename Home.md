@@ -24,13 +24,21 @@ The tool, with its multiple plugins, enables an analyst to produce a single repo
 
 # Project Goals 
 
-CTI Blueprints aims to accomplish the following goals:
+CTI Blueprints aims to accomplish the following goals over the long-term:
 
 ## Advance the quality and standardization of CTI reporting 
 
 
 ## Further analytic rigor in the CTI community 
-It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference) Through this project, we sought to bake basic analytic tradecraft into the templates so that it becomes muscle memory and enables higher quality reporting. We did....
+It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference) Through this project, we sought to bake basic analytic tradecraft into the templates so that it becomes muscle memory and enables higher quality reporting. The template guidance encourages analysts to more effectively execute the intelligence cycle in several areas. 
+
+First, the templates guide analysts in demonstrating customer relevance to ensure that the reports are actionable for that audience. 
+
+and address implications to make the report actionable for that audience. work with their customers to generate a set of Intelligence Requirements, or questions that the CTI analysts need to answer, to ensure that their CTI reports are ac. By mapping Intelligence Requirements to  to ensure that the CTI report is actionable for that audience. The analysts can 
+
+
+planning with CTI customers toThe templates have a section to list Intelligence Requirements, and we recommend that analysts work with their customers to generate a set of Intelligence Requirements to ensure that the CTI report is actionable for that audience. 
+Intelligence Requirements, Feedback, and Probability, data sources, demonstrate customer relevance 
 
 
 ## Make it easier to consume and share CTI 
