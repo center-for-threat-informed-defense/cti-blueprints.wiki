@@ -5,7 +5,7 @@ CTI Blueprints is a free suite of templates and tools that helps Cyber Threat In
 
 # Who is CTI Blueprints For? 
 
-This project is targeted at any CTI team seeking to build actionable reports and/or automate manual processes. We designed this project with the understanding that CTI teams have different resources, and their customers have different requirements. Our templates and tools are customizable for your needs while still supporting the standardization of intelligence report content and sharing. Each of our templates is designed to be actionable for specific CTI customers, SOC analysts, Threat Hunt, Red Team/Purple Team, and Executive audiences. 
+This project is targeted at any CTI team seeking a standard format for report production and/or to reduce manual processes in their workflow. Everyone does CTI differently, but it is our hope that CTI teams of all different resources and stakeholders will find value in some aspect of the project. For example, some teams may not incorporate the CTI Blueprints tools into their workflow and may choose to only leverage the templates as a standalone product. This is still a huge value-add, as it provides the analytic building blocks to get new team members up to speed quickly and ensure consistency in production regardless of author, reducing burden on the CTI team. Or, some teams may choose to only use the CTI Blueprints Publishing Tool to upload JSON files and quickly create custom content for their audiences. 
 
 # Use Cases 
 
