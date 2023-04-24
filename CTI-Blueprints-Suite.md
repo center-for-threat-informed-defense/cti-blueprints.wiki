@@ -1,6 +1,6 @@
 # Overview
 
-The CTI Blueprints Suite is a free, open-source resource comprised of two discreet tools for report production. The **CTI Authoring Tool**, is a web-based tool that allows you to select a template, fill it out, and generate a JSON file. The second tool is the **CTI Publishing Tool**, a CLI which lets you select a file format for publication. The CTI Blueprints Suite addresses a variety of use cases, and depending on your stakeholder needs, you may choose to use only one of the tools, or both. 
+The CTI Blueprints Suite is a free, open-source resource comprised of two discreet tools for report production. The **CTI Blueprints Authoring Tool**, is a web-based tool that allows you to select a template, fill it out, and generate a JSON file. The second tool is the **CTI Blueprints Publishing Tool**, a CLI which lets you select a file format for publication. The CTI Blueprints Suite addresses a variety of use cases, and depending on your stakeholder needs, you may choose to use only one of the tools, or both. 
 
 ## Getting Started 
 
