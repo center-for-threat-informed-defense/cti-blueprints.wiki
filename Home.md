@@ -33,11 +33,11 @@ Currently, CTI is produced with different data, in different formats, and of var
 ## Further analytic rigor in the CTI community 
 It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference to Oosthoek and Doerr) Through this project, we sought to encourage basic analytic tradecraft in the templates to enable higher quality reporting. 
 
-The **Intelligence Requirements** field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. 
+The **Intelligence Requirements** field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Planning and Direction is the first step of the Intelligence Cycle and guides the next steps in the process. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. By using the 
  
   *Note* This field does not contain specific guidance, as it needs to be customized by individual teams. 
 
-The **Feedback** field encourages CTI analysts to 
+The **Feedback** field encourages CTI analysts to elicit 
 
   *Note* The templates suggest a 
 
