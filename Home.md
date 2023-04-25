@@ -33,13 +33,13 @@ Currently, CTI is produced with different data, in different formats, and of var
 ## Further analytic rigor in the CTI community 
 It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference to Oosthoek and Doerr) Through this project, we sought to encourage basic analytic tradecraft in the templates to enable higher quality reporting. 
 
-The **Intelligence Requirements** field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Planning and Direction is the first step of the Intelligence Cycle and guides the next steps in the process. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. By using the 
+The **Intelligence Requirements** field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Planning and Direction is the first step of the Intelligence Cycle and guides the execution of the following steps. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. By using the 
  
   *Note* This field does not contain specific guidance, as it needs to be customized by individual teams. 
 
-The **Feedback** field encourages CTI analysts to elicit 
+The **Feedback** field encourages CTI analysts to elicit feedback from their customers on whether the report addressed their Intelligence Requirements, how the report could be more actionable, additional Intelligence Requirement questions to answer, etc. Feedback is critical, as CTI analysts have no way of knowing if their report was actionable without a dialogue with their customers. Ideally, there should be a feedback loop to eliminate silos and optimize CTI production. 
 
-  *Note* The templates suggest a 
+  *Note* The templates suggest that CTI analysts provide a point of contact (e.g., an email address) for customer feedback, but teams should use whatever feedback mechanism works best for them. The sample reports provide an example survey that CTI teams can use for feedback. 
 
 The **Probability** matrix 
 
