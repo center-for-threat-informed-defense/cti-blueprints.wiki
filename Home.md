@@ -46,10 +46,11 @@ The **Probability** matrix encourages CTI analysts to properly express and expla
 The **Data Sources** field encourages CTI analysts to cite the underlying sources that underpin the analysis to back up their assessments. 
 
 ## Make it easier to consume and share CTI 
+Most CTI is shared in varying formats and with varying data. Having a standard for what makes a good CTI report, a common machine-readable JSON format, and a means of transforming that JSON into an easily consumable product for a specific audience makes it easier to consume and share CTI. 
 
 ## Reduce manual processes in report building 
 
-## Support increased integration between CTI teams and their stakeholders to enable better outcomes. eliminate silos 
+## Support increased integration between CTI teams and their stakeholders to enable better outcomes. 
 
 # Get Started
 
