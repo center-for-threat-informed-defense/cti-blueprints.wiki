@@ -49,8 +49,10 @@ The **Data Sources** field encourages CTI analysts to cite the underlying source
 Most CTI is shared in varying formats and with varying data. Having a standard for what makes a good CTI report, a common machine-readable JSON format, and a means of transforming that JSON into an easily consumable product for a specific audience makes it easier to consume and share CTI. 
 
 ## Reduce manual processes in report building 
+The CTI Blueprints Suite of tools reduces manual processes through its out-of-the-box plugins that save time, reduce user error, and support consistency. The pre-built plugins allow analysts to automatically fill tables from CSVs, connect and auto-search from MITRE ATT&CK, integrate with Attack Flow and D3FEND, and recall dynamic lists, such as Intelligence Requirements. Analysts can also build their own plugins to tailor the tool to their resources and needs, and we hope that the project will continue to expand its plugin library. 
 
 ## Support increased integration between CTI teams and their stakeholders to enable better outcomes. 
+The CTI Blueprints templates were designed to enable the CTI teams to provide their customers the data they need when they need it. For example, the Intrusion Analysis template was built so that CTI teams can provide more tactical information faster to the Incident Response (IR) team, which is typically a fast-moving unit. We designed the template in the hope of increased dialogue between IR and CTI teams, with the CTI team providing net new information to enable intel-led detection and reduce the burden on the IR team. The Executive template was designed to provide executives with the information they need to make decisions in a format that is easily digested by them. A small example of how we sought to increase integration between CTI teams and their customers was by adding a "Criticality" field in the header of each template to alleviate customer report fatigue. 
 
 # Get Started
 
