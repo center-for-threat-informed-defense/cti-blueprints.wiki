@@ -31,7 +31,7 @@ Through this project, we hope to foster the following outcomes in the industry o
 Currently, CTI is produced with different data, in different formats, and of varying quality. This inconsistency and lack of standardization imposes costs on analysts and other customers, who struggle to rapidly identify relevance to their organization and manipulate unstructured data. CTI Blueprints increases the operational relevance and quality of CTI reporting through a set of standardized templates with baked-in guidance that includes the essential elements of information required by a specific customer.  We developed these templates by identifying the key decisions that CTI audiences, such as the SOC, need to make. From there, we identified the key decision-enabling data points, provided by CTI, and included those data points as fields in the template with prescriptive guidance on how to fill them out for maximum impact. We also designed the suite of tools to increase the quality and usability of CTI reporting through a machine-readable JSON export format. 
 
 ## Further analytic rigor in the CTI community 
-It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference to Oosthoek and Doerr) Through this project, we sought to encourage basic analytic tradecraft in the templates to enable higher quality reporting. 
+It has been argued that CTI is a product without a process and simply throws more technology at the problems when, in fact, CTI needs a more rigorous analytic framework for understanding the threat environment and creating actionable reports. (insert reference to Oosthoek and Doerr) Through this project, we sought to encourage basic analytic tradecraft in the templates to enable higher quality reporting in the following ways:
 
 The **Intelligence Requirements** field encourages analysts to work with their customers to generate a set of questions that the CTI team needs to answer to ensure that their reporting is actionable for that specific audience. Planning and Direction is the first step of the Intelligence Cycle and guides the execution of the following steps. Writing reports to a set of Intelligence Requirements will help CTI analysts prioritize their data collection and analysis efforts, identify gaps, and be better equipped to measure the success of their reports. By using the 
  
@@ -41,11 +41,9 @@ The **Feedback** field encourages CTI analysts to elicit feedback from their cus
 
   *Note* The templates suggest that CTI analysts provide a point of contact (e.g., an email address) for customer feedback, but teams should use whatever feedback mechanism works best for them. The sample reports provide an example survey that CTI teams can use for feedback. 
 
-The **Probability** matrix 
+The **Probability** matrix encourages CTI analysts to properly express and explain uncertainties associated with major analytic judgments. Consistency in the terms used is critical for success in expressing uncertainty.  
 
-planning with CTI customers toThe templates have a section to list Intelligence Requirements, and we recommend that analysts work with their customers to generate a set of Intelligence Requirements to ensure that the CTI report is actionable for that audience. 
-Intelligence Requirements, Feedback, and Probability, data sources, demonstrate customer relevance 
-
+The **Data Sources** field encourages CTI analysts to cite the underlying sources that underpin the analysis to back up their assessments. 
 
 ## Make it easier to consume and share CTI 
 
