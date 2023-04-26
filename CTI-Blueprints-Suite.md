@@ -23,7 +23,13 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
-Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment.  
+Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment. 
+
+**Save** 
+
+**Import**
+
+**Open** 
 
 ## Choose What Data is Used and How It is Expressed 
 
