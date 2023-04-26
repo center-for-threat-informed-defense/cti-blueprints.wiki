@@ -9,7 +9,7 @@ The quickest and easiest way to get started is to access the CTI Authoring Tool 
 When you first open the CTI Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. From there, click on File > New File and select your template. The form will be blank. Reference the CTI Blueprints Word template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output. 
 
 
-## Choose How Data is Collected 
+### Choose How Data is Collected 
 
 You can choose to enter the data in manually or leverage one of our out-of-the-box plugins to save time and reduce human error. Here are our currently available plugins: 
 
@@ -31,7 +31,7 @@ Keep in mind that since this is an extensible format, more plugins can be built 
 
 **Open** 
 
-## Choose What Data is Used and How It is Expressed 
+### Choose What Data is Used and How It is Expressed 
 
 After filling out the form, the Authoring tool exports a JSON file. Analysts can select what data is used in the final product, and the Publishing Tool allows for multiple file formats, including PDF, email, etc. Additional file formats can be added as needed. 
 
