@@ -1,12 +1,12 @@
 # Overview
 
-The CTI Blueprints Suite is a free, open-source resource comprised of two discreet tools for report production. The **CTI Blueprints Authoring Tool**, is a web-based tool that allows you to select a template, fill it out, and generate a JSON file. The second tool is the **CTI Blueprints Publishing Tool**, a CLI which lets you select a file format for publication. The CTI Blueprints Suite addresses a variety of use cases, and depending on your stakeholder needs, you may choose to use only one of the tools, or both. 
+The CTI Blueprints Suite is a free, open-source resource comprised of two discreet tools for report production. The **CTI Blueprints Authoring Tool**, is a web-based tool that allows you to select a template, fill it out, and generate a JSON file. The second tool is the **CTI Blueprints Publishing Tool**, a CLI which lets you select a file format for publication and generate human and machine-readable assets to address a variety of use cases. 
 
 ## Getting Started 
 
-The quickest and easiest way to get started is to access the CTI Authoring Tool with our online option. You can access the tool here. However, we recommend running the tool on a centralized server instead of locally so that you can generate and track report numbers. You can do that by xyz. 
+The quickest and easiest way to get started is to access the CTI Authoring Tool with our online option. You can access the tool here. We recommend running the tool on a centralized server instead of locally so that you can generate and track report numbers. You can do that by xyz. 
 
-When you first open the CTI Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. From there, click on File > New File and select your template. The form will be blank. Reference the CTI Blueprints Word template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will not show up in the JSON output. 
+When you first open the CTI Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. From there, click on File > New File and select your template. The form will be blank. Reference the CTI Blueprints Word template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output. 
 
 
 ## Choose How Data is Collected 
@@ -25,9 +25,8 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 
 Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment.  
 
-## Choose What Data is Used
+## Choose What Data is Used and How It is Expressed 
 
-- JSON format 
+After filling out the form, the Authoring tool exports a JSON file. Analysts can select what data is used in the final product, and the Publishing Tool allows for multiple file formats, including PDF, email, etc. Additional file formats can be added as needed. 
 
-## Choose How Data is Expressed 
-- PDF, emailed etc. 
+
