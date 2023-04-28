@@ -29,7 +29,7 @@ Keep in mind that since this is an extensible format, more plugins can be built 
 Saves the file in JSON format, which can be imported back into the tool for future editing. 
 
 **Import**
-Allows analysts to select a specific template to import a saved JSON file back into the tool for continued editing. 
+Allows analysts to select a template and load a saved JSON file back into the tool for continued editing. 
 
 **Open** 
 Allows analysts to upload a JSON file, and the tool will do its best to populate the fields with the data.
