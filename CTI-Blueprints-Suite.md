@@ -4,7 +4,7 @@ The CTI Blueprints Suite is a free, open-source resource comprised of two discre
 
 ## Getting Started 
 
-The quickest and easiest way to get started is to access The CTI Blueprints Authoring Tool with our online option. You can access the tool here. We recommend running the tool on a centralized server instead of locally so that you can generate and track report numbers. You can do that by xyz. 
+The quickest and easiest way to get started is to access The CTI Blueprints Authoring Tool with our online option. You can access the tool here. 
 
 When you first open the Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. From there, click on File > New File and select your template. The form will be blank. Reference the associated CTI Blueprints template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output and can be further tailored in the Publishing tool. 
 
