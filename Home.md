@@ -14,6 +14,8 @@ CTI Blueprints is targeted at any CTI team seeking a standard format for report 
 
 Everyone does CTI differently, but we believe that CTI producers of all different resource levels and CTI consumers will find value in this attempt to standardize and streamline certain aspects of the process. For example, some teams may choose to customize and deploy the Word templates. Other teams may adopt the CTI Blueprints Suite for authoring and publishing reports in a highly flexible, tailored manner.
 
+![image](https://user-images.githubusercontent.com/104849589/235793885-90aa224a-173b-426f-9dec-03d4a9770b74.png) 
+
 # Use Cases 
 
 The CTI Blueprints project is designed to support cyber intelligence teams in their production. It enables scale, repeatability, and targeted dissemination of reports, analysis, and data, acting as a force multiplier for teams. 
@@ -30,6 +32,7 @@ Bringing new members of the team up to speed quickly, reducing the likelihood of
 
 The tool, with its multiple plugins, enables an analyst to produce a single report that upon publication, can create a machine-readable JSON that can be automatically ingested into defensive systems and knowledge management systems. This reduces the amount of time required by analysts to maintain systems and deal with cleaning the data, freeing them up to focus on analysis and producing high impact reports. 
 
+![image](https://user-images.githubusercontent.com/104849589/235794140-0cb3e6df-8d66-4d9e-b667-e771fb40af7e.png) 
 # Project Goals 
 
 We intend to impact the industry in the following ways:
@@ -69,6 +72,8 @@ The CTI Blueprints Suite of tools reduces manual processes through a set of plug
 ## Support increased integration between CTI teams and their stakeholders to enable better outcomes
 
 The CTI Blueprints templates were designed to enable the CTI teams to provide their customers the data they need when they need it. For example, the Intrusion Analysis template was built so that CTI teams can provide more tactical information faster to the Incident Response (IR) team, which is typically a fast-moving unit. We designed the template in the hope of increased dialogue between IR and CTI teams, with the CTI team providing net new information to enable intel-led detection and reduce the burden on the IR team. The Executive template was designed to provide executives with the information they need to make decisions in a format that is easily digested by them. 
+
+![image](https://user-images.githubusercontent.com/104849589/235797611-b15055b8-6d62-4a85-b428-84cc777264ae.png)
 
 # Get Started
 
