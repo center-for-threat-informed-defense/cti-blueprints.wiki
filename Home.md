@@ -67,7 +67,7 @@ Most CTI is shared as prose without much structured data (aside from IOCs). Havi
 
 ## Reduce manual processes in report building 
 
-The CTI Blueprints Suite of tools reduces manual processes through a set of plugins that save time, reduce user error, and connect reports to other data sources. In the future, the built-in plugins will allow analysts to automatically fill tables from CSVs, connect and auto-search from MITRE ATT&CK, integrate with Attack Flow and D3FEND, and recall dynamic lists, such as Intelligence Requirements. Analysts can also build their own plugins to tailor the tool to their resources and needs, and we hope that the project will continue to expand its plugin library.
+The CTI Blueprints Suite of tools reduces manual processes through a set of plugins that save time, reduce user error, and connect reports to other data sources. In the future, the built-in plugins will allow analysts to automatically fill tables from CSVs, connect and auto-search from MITRE ATT&CK, and integrate with Attack Flow and D3FEND. Analysts can also build their own plugins to tailor the tool to their resources and needs, and we hope that the project will continue to expand its plugin library.
 
 ## Support increased integration between CTI teams and their stakeholders to enable better outcomes
 
