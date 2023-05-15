@@ -60,6 +60,8 @@ It has been argued that CTI is a product without a process and simply throws mor
   - Consistency in the terms used is critical for success in expressing uncertainty.  
 - **Data Sources**
   - Encourage CTI analysts to cite the underlying sources that underpin the analysis to back up their assessments. 
+- **Intelligence Gaps**
+  - Encourage CTI analysts to identify information that, if known, would change their assessments. 
 
 ## Make it easier to consume and share CTI 
 
