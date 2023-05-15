@@ -32,8 +32,11 @@ Bringing new members of the team up to speed quickly, reducing the likelihood of
 
 The tool, with its multiple plugins, enables an analyst to produce a single report that upon publication, can create a machine-readable JSON that can be automatically ingested into defensive systems and knowledge management systems. This reduces the amount of time required by analysts to maintain systems and deal with cleaning the data, freeing them up to focus on analysis and producing high impact reports. 
 
-![image](https://user-images.githubusercontent.com/104849589/235794140-0cb3e6df-8d66-4d9e-b667-e771fb40af7e.png) 
+![architecture_diagram_touch_up copy 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/710adb6e-7728-4fee-bd9b-34348368100d)
+
+
 # Project Goals 
+
 
 We intend to impact the industry in the following ways:
 
