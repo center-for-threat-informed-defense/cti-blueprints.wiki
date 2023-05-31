@@ -4,9 +4,19 @@ The CTI Blueprints Suite is a free, open-source resource comprised of two easy t
 
 ## Getting Started 
 
-The quickest and easiest way to get started is to access The CTI Blueprints Authoring Tool with our online option. You can access the tool here (link). 
+The quickest and easiest way to get started is to access The CTI Blueprints Authoring Tool with our online option. You can access the tool [here](https://github.com/center-for-threat-informed-defense/cti-blueprints/releases). 
 
-When you first open the Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. From there, click on File > New File and select your template. The form will be blank. Reference the associated CTI Blueprints template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output and can be further tailored in the Publishing tool. 
+When you first open the Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. 
+
+
+//screenshot of SplashPage
+
+
+
+From there, click on File > New File and select your template. The form will be blank. Reference the associated CTI Blueprints template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output and can be further tailored in the Publishing tool. 
+
+
+//screenshot zoomed in of creating a report 
 
 
 ### Choose How Data is Collected 
@@ -31,6 +41,6 @@ Allows analysts to upload a previously saved JSON file.
 
 ### Choose What Data is Used and How It is Expressed 
 
-After filling out the form, the Authoring tool exports a JSON file. The CTI Blueprints Publishing tool allows analysts to select what data is used in the final product and allows for multiple file formats, including PDF, email, etc. Additional file formats can be added as needed. 
+After filling out the form, the Authoring tool exports a JSON file. The CTI Blueprints Publishing tool allows analysts to select what data is used in the final product and allows for multiple file formats, including PDF and Word. Additional file formats can be added as needed. 
 
 
