@@ -9,8 +9,7 @@ Detailed Documentation on installing tools, creating plugins, or any other techn
 ## Suggested Plugins
 Here is a list of potential plugins that we believe would benefit the community. 
 
-* **OpenCTI Plugin **
-This plugin would create the ability to pull indicators directly from OpenCTI into the Authoring Tool. 
+* **OpenCTI Plugin** This plugin would create the ability to pull indicators directly from OpenCTI into the Authoring Tool. 
 
 * **Malware Analysis Plugin**
 This plugin would send malware hashes via an API to virtual sandboxes and return a link of the malware report, if one exists, to be embedded in the Authoring Tool. 
@@ -24,4 +23,4 @@ This plugin would take the IOCs entered into the Authoring Tool and search acros
 * **List Plugin**
 This plugin would create the ability to store or recall a list from a specified location, such as Intelligence Requirements or Actor Motivation. 
 
-If you would like to get involved, please feel free to [submit](https://github.com/center-for-threat-informed-defense/cti-blueprints/issues) your own plugin ideas here, or [help](https://github.com/center-for-threat-informed-defense/cti-blueprints/pulls)the community by developing them! 
+If you would like to get involved, please feel free to [submit](https://github.com/center-for-threat-informed-defense/cti-blueprints/issues) your own plugin ideas here, or [help] (https://github.com/center-for-threat-informed-defense/cti-blueprints/pulls)the community by developing them! 
