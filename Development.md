@@ -23,4 +23,4 @@ This plugin would take the IOCs entered into the Authoring Tool and search acros
 * **List Plugin**
 This plugin would create the ability to store or recall a list from a specified location, such as Intelligence Requirements or Actor Motivation. 
 
-If you would like to get involved, please feel free to [submit](https://github.com/center-for-threat-informed-defense/cti-blueprints/issues) your own plugin ideas here, or [help] (https://github.com/center-for-threat-informed-defense/cti-blueprints/pulls)the community by developing them! 
+If you would like to get involved, please feel free to [submit](https://github.com/center-for-threat-informed-defense/cti-blueprints/issues) your own plugin ideas here, or [help](https://github.com/center-for-threat-informed-defense/cti-blueprints/pulls) the community by developing them! 
