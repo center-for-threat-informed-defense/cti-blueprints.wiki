@@ -21,6 +21,6 @@ This plugin would work with Tableau or another visualization tool to create a ti
 This plugin would take the IOCs entered into the Authoring Tool and search across the different repositories available, such as the TIP, SIEM, etc. and color code the IOCs based on which repository they were found or mark if they had never been seen before. 
 
 * **List Plugin**
-This plugin would create the ability to store or recall a list from a specified location, such as Intelligence Requirements or Actor Motivation. 
+This plugin would create the ability to store or recall a list, such as Intelligence Requirements or Actor Motivation, from a specified location. 
 
 If you would like to get involved, please feel free to [submit](https://github.com/center-for-threat-informed-defense/cti-blueprints/issues) your own plugin ideas here, or [help](https://github.com/center-for-threat-informed-defense/cti-blueprints/pulls) the community by developing them! 
