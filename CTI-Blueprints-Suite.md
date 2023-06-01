@@ -25,11 +25,13 @@ The template will be blank. Reference the associated CTI Blueprints template for
 
 You can choose to enter the data in manually or leverage one of our out-of-the-box plugins to save time and reduce human error. Here are our currently available plugins: 
 
-* The **Auto-Suggest Plugin** auto-suggests entries on the drop-downs, saving the time of scrolling through long lists. 
+* The **Auto-Suggest Plugin** suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
 
 <img width="992" alt="Auto-Suggeset TTPs" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/bef96193-9356-4216-baaf-04f2e6321e65">
 
+
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
+
 
 <img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae4aee20-3d02-4969-8ca1-e238b47cb2c7">
 
@@ -46,6 +48,30 @@ Allows analysts to upload a previously saved JSON file.
 
 The CTI Blueprints Publishing tool allows analysts to select what data is used in the final product and allows for multiple file formats, including PDF and Word. Additional file formats can be added as needed. 
 
-After installing the Publishing tool following the instructions 
+1) Install the Publishing tool following the instructions [here.](https://github.com/center-for-threat-informed-defense/cti-blueprints/wiki/Development)
+
+2) Open your machine terminal and change your directory to where the "cti_publishing_tool" folder is located. For example, if the folder is stored on your desktop, type: 
+
+<img width="398" alt="Screen Shot 2023-06-01 at 3 53 41 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/0e2df123-dfb0-47d6-9ed6-2608f5951cf5">
+
+3) To begin using the tool, type: 
+
+<img width="258" alt="Screen Shot 2023-06-01 at 3 56 21 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/e46828f8-a37b-4790-8d16-1923dd86fd25">
+
+4) The tool will run and ask you to select the type of report you would like to publish. 
+
+ 
+<img width="442" alt="Screen Shot 2023-06-01 at 3 58 49 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/67f3a5a3-041c-4542-a154-f3c6cd7c225e">
+
+
+
+
+5) After you select your report, the tool will prompt you to select the publication format. 
+ 
+<img width="522" alt="Screen Shot 2023-06-01 at 4 06 17 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a9007547-0ef2-4952-a6a8-9c57a49c6804">
+
+
+
+
 
 
