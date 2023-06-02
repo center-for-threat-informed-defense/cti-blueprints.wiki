@@ -14,7 +14,9 @@ CTI Blueprints is targeted at any CTI team seeking a standard format for report 
 
 Everyone does CTI differently, but we believe that CTI producers of all different resource levels and CTI consumers will find value in this attempt to standardize and streamline certain aspects of the process. For example, some teams may choose to customize and deploy the Word templates. Other teams may adopt the CTI Blueprints Suite for authoring and publishing reports in a highly flexible, tailored manner.
 
-![image](https://user-images.githubusercontent.com/104849589/235793885-90aa224a-173b-426f-9dec-03d4a9770b74.png) 
+![Screen Shot 2023-06-02 at 12 06 08 PM](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/14464364-5ab7-4665-b7fc-b737bafcb5ef)
+
+
 
 # Use Cases 
 
@@ -80,17 +82,21 @@ The CTI Blueprints templates were designed to enable the CTI teams to provide th
 
 ![image](https://user-images.githubusercontent.com/104849589/235797611-b15055b8-6d62-4a85-b428-84cc777264ae.png)
 
-# Which Template Do I Use?
+# Which Template Should I Use?
 
 The templates are designed to provide key intelligence in support of one of the four goals of Know, Find, Change, and Inform. Each template is designed to help intelligence teams provide actionable intelligence for their end consumers. This information is also provided within the CTI Blueprints Authoring Tool Splash Page. 
 
-## Know: The Threat Actor Report is designed to be an encyclopedia for the organization for a given threat actor or category of activity. This report should be treated as a living document that should be maintained on a periodic basis by the intelligence team. The primary purpose of this report is to provide an easy reference for tactical teams to understand how the threat actor relates to your organization, what is already known about the group, and useful technical information that can inform follow on actions.  
+## Know
+ The **Threat Actor Report** is designed to be an encyclopedia for the organization for a given threat actor or category of activity. This report should be treated as a living document that should be maintained on a periodic basis by the intelligence team. The primary purpose of this report is to provide an easy reference for tactical teams to understand how the threat actor relates to your organization, what is already known about the group, and useful technical information that can inform follow on actions.  
 
-## Find: The Intrusion Analysis Report is designed to be used in support of active hunting and incident response operations. This report should be treated as an iterative document that focuses more on speed to publication than completeness of information. Given the primary support to incident response teams, this analysis provides actionable indicators for analysts to search for in information systems. It is intended to provide tactical, real-time support to those trying to prevent harm to company systems.  
+## Find
+The **Intrusion Analysis Report** is designed to be used in support of active hunting and incident response operations. This report should be treated as an iterative document that focuses more on speed to publication than completeness of information. Given the primary support to incident response teams, this analysis provides actionable indicators for analysts to search for in information systems. It is intended to provide tactical, real-time support to those trying to prevent harm to company systems.  
 
-## Change: The Campaign Report is designed to highlight new information related to a threat actor or capabilities. This should focus on new information and highlight how it poses a changed risk to your organization. This should not be an exhaustive product cataloguing all information about the topic, but rather a succinct report designed to convey a change in the status quo to the intended recipient. 
+## Change
+The **Campaign Report** is designed to highlight new information related to a threat actor or capabilities. This should focus on new information and highlight how it poses a changed risk to your organization. This should not be an exhaustive product cataloguing all information about the topic, but rather a succinct report designed to convey a change in the status quo to the intended recipient. 
  
-## Inform: The Executive Report is designed to inform senior decision makers about a particular risk. This should be focused on executive audiences and in support of strategic problems. It will focus on why and how, rather than what and when. This report will be devoid of technical details and appendices in support of long-form, narrative writing to enable better business decisions.  
+## Inform
+The **Executive Report** is designed to inform senior decision makers about a particular risk. This should be focused on executive audiences and in support of strategic problems. It will focus on why and how, rather than what and when. This report will be devoid of technical details and appendices in support of long-form, narrative writing to enable better business decisions.  
 
 # Get Started
 
