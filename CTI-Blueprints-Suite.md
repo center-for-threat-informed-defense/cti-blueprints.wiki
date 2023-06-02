@@ -66,7 +66,7 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 
 5) Next, select any selections you would like to exclude from the report. 
 
-//Screnshot
+//Screenshot of selection
 
 6) The tool will then prompt you to select the publication format. 
  
@@ -77,6 +77,8 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 <img width="422" alt="Screen Shot 2023-06-01 at 4 09 01 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/3dd6de0b-4375-4e4b-8562-edbe12843bb2">
 
 7) The tool will publish your report and deposit it in the "output" file located within the "cti_publishing_tool" folder. 
+
+//Screenshot of final report 
 
 
 
