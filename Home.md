@@ -14,7 +14,9 @@ CTI Blueprints is targeted at any CTI team seeking a standard format for report 
 
 Everyone does CTI differently, but we believe that CTI producers of all different resource levels and CTI consumers will find value in this attempt to standardize and streamline certain aspects of the process. For example, some teams may choose to customize and deploy the Word templates. Other teams may adopt the CTI Blueprints Suite for authoring and publishing reports in a highly flexible, tailored manner.
 
-![Screen Shot 2023-06-02 at 12 06 08 PM](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/14464364-5ab7-4665-b7fc-b737bafcb5ef)
+
+
+<img width="1014" alt="Screen Shot 2023-06-06 at 8 47 52 AM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/682ef1a7-6fcb-4f0d-9c99-4b14f51637b2">
 
 
 
