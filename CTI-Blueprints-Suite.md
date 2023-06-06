@@ -69,7 +69,6 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 <img width="788" alt="Screen Shot 2023-06-06 at 9 54 57 AM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a817d29b-2059-4ee4-8f77-a73ad29733fd">
 
 
-
 6) The tool will then prompt you to select the publication format. 
  
 <img width="522" alt="Screen Shot 2023-06-01 at 4 06 17 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a9007547-0ef2-4952-a6a8-9c57a49c6804">
@@ -80,7 +79,6 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 
 7) The tool will publish your report and deposit it in the "output" file located within the "cti_publishing_tool" folder. 
 
-//Screenshot of final report 
 
 
 
