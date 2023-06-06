@@ -63,21 +63,21 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
  
 <img width="442" alt="Screen Shot 2023-06-01 at 3 58 49 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/67f3a5a3-041c-4542-a154-f3c6cd7c225e">
 
+5) The tool will then prompt you to select the publication format. 
+ 
+<img width="522" alt="Screen Shot 2023-06-01 at 4 06 17 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a9007547-0ef2-4952-a6a8-9c57a49c6804">
 
-5) Next, the tool will prompt you to select any selections you would like to exclude from the report, or select only the sections you would like to include. You can also choose to publish all fields. 
+
+6) Next, the tool will prompt you to select any selections you would like to exclude from the report, or select only the sections you would like to include. You can also choose to publish all fields. 
 
 <img width="788" alt="Screen Shot 2023-06-06 at 9 54 57 AM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a817d29b-2059-4ee4-8f77-a73ad29733fd">
 
 
-6) The tool will then prompt you to select the publication format. 
- 
-<img width="522" alt="Screen Shot 2023-06-01 at 4 06 17 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a9007547-0ef2-4952-a6a8-9c57a49c6804">
-
-6) Input the file path of the JSON exported from the Authoring Tool. 
+7) Input the file path of the JSON exported from the Authoring Tool. 
 
 <img width="422" alt="Screen Shot 2023-06-01 at 4 09 01 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/3dd6de0b-4375-4e4b-8562-edbe12843bb2">
 
-7) The tool will publish your report and deposit it in the "output" file located within the "cti_publishing_tool" folder. 
+8) The tool will publish your report and deposit it in the "output" file located within the "cti_publishing_tool" folder. 
 
 
 
