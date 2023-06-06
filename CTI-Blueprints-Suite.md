@@ -48,7 +48,7 @@ Allows analysts to upload a previously saved JSON file.
 
 The CTI Blueprints Publishing tool allows analysts to select what data is used in the final product and allows for multiple file formats, including PDF and Word. Additional file formats can be added as needed. 
 
-1) Install the Publishing tool following the instructions [here.](https://github.com/center-for-threat-informed-defense/cti-blueprints/wiki/Development)
+1) Install the Publishing tool following the instructions [here](https://github.com/center-for-threat-informed-defense/cti-blueprints/wiki/CTI-Publishing)
 
 2) Open your machine terminal and change your directory to where the "cti_publishing_tool" folder is located. For example, if the folder is stored on your desktop, type: 
 
