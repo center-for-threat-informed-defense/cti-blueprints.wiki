@@ -1,4 +1,4 @@
-Detailed Documentation on installing tools, creating plugins, or any other technical details needed (Mike + Tiffany)
+
 
 
 
