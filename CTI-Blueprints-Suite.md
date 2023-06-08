@@ -11,11 +11,12 @@ When you first open the Authoring Tool, you will see the SplashPage, which will 
 
 From there, click on File > New File and select your template. 
 
-<img width="491" alt="Create new report" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/43f4be19-1e7c-46a9-80c0-3039e5e904d4">
+<img width="491" alt="Create new report" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/431bb1a8-3e94-4a5a-bab2-eaa9440078a7">
 
 The template will be blank. Reference the associated CTI Blueprints template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output and can be further tailored in the Publishing tool. 
 
-<img width="1676" alt="Blank Campaign Form" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/23bfd58f-8719-4e69-848c-b2e340a92b03">
+<img width="1676" alt="Blank Campaign Form" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/df5baac3-065e-4f9c-aa16-c82d0ad5e6e6">
+
 
 
 ### Choose How Data is Collected 
@@ -32,12 +33,13 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
+<img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae40d32d-c58c-4580-96db-16de1077d6cf">
 
-<img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae4aee20-3d02-4969-8ca1-e238b47cb2c7">
 
 The Authoring Tool also suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
 
-<img width="992" alt="Auto-Suggeset TTPs" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/bef96193-9356-4216-baaf-04f2e6321e65">
+<img width="992" alt="Auto-Suggeset TTPs" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/bdb18045-ae81-4755-97c2-6d4f20fba2a1">
+
 
 
 Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment. 
@@ -56,16 +58,19 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 
 2) Open your machine terminal and change your directory to where the "cti_publishing_tool" folder is located. For example, if the folder is stored on your desktop, type: 
 
-<img width="398" alt="Screen Shot 2023-06-01 at 3 53 41 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/0e2df123-dfb0-47d6-9ed6-2608f5951cf5">
+<img width="398" alt="Screen Shot 2023-06-01 at 3 53 41 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/23acaed6-b9f8-49ff-a7f4-6714bd93e8c1">
+
 
 3) To begin using the tool, type: 
 
-<img width="258" alt="Screen Shot 2023-06-01 at 3 56 21 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/e46828f8-a37b-4790-8d16-1923dd86fd25">
+<img width="258" alt="Screen Shot 2023-06-01 at 3 56 21 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/feb31bc9-17c2-4b41-8b72-5710188305df">
+
 
 4) The tool will run and ask you to select the type of report you would like to publish. 
 
  
-<img width="442" alt="Screen Shot 2023-06-01 at 3 58 49 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/67f3a5a3-041c-4542-a154-f3c6cd7c225e">
+<img width="442" alt="Screen Shot 2023-06-01 at 3 58 49 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/76168523-edaa-4816-b410-bd2bea0d20a6">
+
 
 5) The tool will then prompt you to select the publication format. 
  
