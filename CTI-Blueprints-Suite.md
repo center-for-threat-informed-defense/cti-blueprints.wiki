@@ -9,9 +9,6 @@ The quickest and easiest way to get started is to access The CTI Blueprints Auth
 When you first open the Authoring Tool, you will see the SplashPage, which will assist you in selecting the template that is most appropriate for your use case. 
 
 
-//screenshot of SplashPage
-
-
 From there, click on File > New File and select your template. 
 
 <img width="491" alt="Create new report" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/43f4be19-1e7c-46a9-80c0-3039e5e904d4">
@@ -25,15 +22,22 @@ The template will be blank. Reference the associated CTI Blueprints template for
 
 You can choose to enter the data in manually or leverage one of our out-of-the-box plugins to save time and reduce human error. Here are our currently available plugins: 
 
-* The **Auto-Suggest Plugin** suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
+* The **D3FEND Plugin** creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
 
-<img width="992" alt="Auto-Suggeset TTPs" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/bef96193-9356-4216-baaf-04f2e6321e65">
+
+
+* The **Attack Flow Plugin** allows you to upload an Attack Flow json file to the Authoring Tool
+
 
 
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
 
 <img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae4aee20-3d02-4969-8ca1-e238b47cb2c7">
+
+The Authoring Tool also suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
+
+<img width="992" alt="Auto-Suggeset TTPs" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/bef96193-9356-4216-baaf-04f2e6321e65">
 
 
 Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment. 
