@@ -23,14 +23,6 @@ The template will be blank. Reference the associated CTI Blueprints template for
 
 You can choose to enter the data in manually or leverage one of our out-of-the-box plugins to save time and reduce human error. Here are our currently available plugins: 
 
-* The **D3FEND Plugin** creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
-
-
-
-* The **Attack Flow Plugin** allows you to upload an Attack Flow json file to the Authoring Tool
-
-
-
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
 <img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae40d32d-c58c-4580-96db-16de1077d6cf">
@@ -39,8 +31,6 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 The Authoring Tool also suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
 
 <img width="992" alt="Auto-Suggeset TTPs" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/bdb18045-ae81-4755-97c2-6d4f20fba2a1">
-
-
 
 Keep in mind that since this is an extensible format, more plugins can be built to increase tool usability or tailor to your environment. 
 
@@ -74,12 +64,11 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 
 5) The tool will then prompt you to select the publication format. 
  
-<img width="522" alt="Screen Shot 2023-06-01 at 4 06 17 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a9007547-0ef2-4952-a6a8-9c57a49c6804">
-
+![image](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/d69cce08-b678-4e19-a9a2-6e220c0d0d32)
 
 6) Next, the tool will prompt you to select any selections you would like to exclude from the report, or select only the sections you would like to include. You can also choose to publish all fields. 
 
-<img width="788" alt="Screen Shot 2023-06-06 at 9 54 57 AM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/a817d29b-2059-4ee4-8f77-a73ad29733fd">
+
 
 
 7) Input the file path of the JSON exported from the Authoring Tool. 
