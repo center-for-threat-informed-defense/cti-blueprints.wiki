@@ -16,7 +16,8 @@ Everyone does CTI differently, but we believe that CTI producers of all differen
 
 
 
-<img width="1014" alt="Screen Shot 2023-06-06 at 8 47 52 AM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/682ef1a7-6fcb-4f0d-9c99-4b14f51637b2">
+<img width="1014" alt="Screen Shot 2023-06-06 at 8 47 52 AM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/82f68a9e-660a-4716-88e7-995ffb4c8e46">
+
 
 
 
@@ -36,7 +37,8 @@ Bringing new members of the team up to speed quickly, reducing the likelihood of
 
 The tool, with its multiple plugins, enables an analyst to produce a single report that upon publication, can create a machine-readable JSON that can be automatically ingested into defensive systems and knowledge management systems. This reduces the amount of time required by analysts to maintain systems and deal with cleaning the data, freeing them up to focus on analysis and producing high impact reports. 
 
-![architecture_diagram_touch_up copy 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/710adb6e-7728-4fee-bd9b-34348368100d)
+![architecture_diagram_touch_up copy 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ed9cba06-0a95-4fb3-bf39-e9030c7955c5)
+
 
 
 # Project Goals 
