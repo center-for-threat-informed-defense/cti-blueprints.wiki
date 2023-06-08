@@ -68,12 +68,13 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 
 6) Next, the tool will prompt you to select any selections you would like to exclude from the report, or select only the sections you would like to include. You can also choose to publish all fields. 
 
+![image](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/2177e968-6f80-44e4-973f-466a411fcd2f)
 
 
 
 7) Input the file path of the JSON exported from the Authoring Tool. 
 
-<img width="422" alt="Screen Shot 2023-06-01 at 4 09 01 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/3dd6de0b-4375-4e4b-8562-edbe12843bb2">
+![image](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/1bbf66b3-679f-4d2b-8bf8-d566402bdb3f)
 
 8) The tool will publish your report and deposit it in the "output" file located within the "cti_publishing_tool" folder. 
 
