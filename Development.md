@@ -23,11 +23,5 @@ This plugin would take the IOCs entered into the Authoring Tool and search acros
 * **List Plugin**
 This plugin would create the ability to store or recall a list, such as Intelligence Requirements or Actor Motivation, from a specified location. 
 
-* **Attack Flow Plugin** 
-This plugin would allow you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, saving the analyst the time of manually filling the table. 
-
-* **D3FEND Plugin** 
-This plugin would create a link to the appropriate controls in MITRE D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
-
 
 If you would like to get involved, please feel free to [submit](https://github.com/center-for-threat-informed-defense/cti-blueprints/issues) your own plugin ideas, or [help](https://github.com/center-for-threat-informed-defense/cti-blueprints/pulls) the community by developing them! 
