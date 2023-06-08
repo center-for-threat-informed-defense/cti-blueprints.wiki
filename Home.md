@@ -106,8 +106,8 @@ The **Executive Report** is designed to inform senior decision makers about a pa
 
 Here are a few ways for you to learn more and get started with CTI Blueprints. 
 
-1. **Check out the templates.** Reviewing the templates and their baked-in guidance is a great place to start learning about CTI Blueprints. Currently, we provide Intrusion Analysis, Executive, Campaign, and Threat Actor Profile templates.  
-2. **Review the sample reports.** Each template has an accompanying sample report to demonstrate how the published report could look. 
+1. **Check out the [templates](https://github.com/center-for-threat-informed-defense/cti-blueprints/tree/main/templates).** Reviewing the templates and their baked-in guidance is a great place to start learning about CTI Blueprints. Currently, we provide Intrusion Analysis, Executive, Campaign, and Threat Actor Profile templates.  
+2. **Review the [sample reports ](https://github.com/center-for-threat-informed-defense/cti-blueprints/tree/main/samples ).** Each template has an accompanying sample report to demonstrate how the published report could look. 
 3. **Generate and publish your own reports.** The CTI Blueprints Suite addresses a wide range of use cases. The Authoring Tool is a user-friendly interface that runs in your browser and generates a JSON file. The Publishing Tool is a CLI that allows analysts to generate both machine and human-readable assets. 
 4. **Tell us what you think.** Find us [on LinkedIn](https://www.linkedin.com/showcase/center-for-threat-informed-defense/) or email us at ctid@mitre-engenuity.org and let us know how you're using CTI Blueprints and what ideas you have to improve it. 
 5. **Spread the word!** Our goal is to increase adoption of CTI Blueprints in the community and have analysts integrate it into their production workflow. CTI Blueprints is open-source, so go ahead and share it in your professional network! 
