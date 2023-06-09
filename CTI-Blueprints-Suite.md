@@ -25,6 +25,9 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 
 <img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae40d32d-c58c-4580-96db-16de1077d6cf">
 
+* The **D3FEND Plugin** creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form.
+
+*The **Attack Flow Plugin** allows you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, saving the analyst the time of manually filling it out.
 
 The Authoring Tool also suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
 
