@@ -15,19 +15,23 @@ The templates are also accompanied by sample reports, which are based on real, p
 
 The **Threat Actor Report** is designed to be an encyclopedia for the organization for a given threat actor or category of activity. This report should be treated as a living document that should be maintained on a periodic basis by the intelligence team. The primary purpose of this report is to provide an easy reference for tactical teams to understand how the threat actor relates to your organization, what is already known about the group, and useful technical information that can inform follow on actions.
 
-<table border="0" cellpadding="50">
+<table>
  <tr>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-TAReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/939998bb-ab3e-4ed3-a480-f719ba08cc99"></a>
-
-   **Download template:**<br>
-   [CTID-TAReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-TAReportTemplate.docx)
   </td>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Threat%20Actor%20Sample%20Report.pdf"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/8aab7026-8ae5-487c-b505-b9cbabf8eb2f"></a>
-
-   **Download sample report:**<br>
-   [CTID Threat Actor Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Threat%20Actor%20Sample%20Report.pdf)
+  </td>
+ </tr>
+ <tr>
+  <td>
+   <strong>Download template:</strong><br>
+   <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-TAReportTemplate.docx">CTID-TAReportTemplate.docx</a>
+  </td>
+  <td>
+   <strong>Download sample report:</strong><br>
+   <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Threat%20Actor%20Sample%20Report.pdf">CTID Threat Actor Sample Report.pdf</a>
   </td>
  </tr>
 </table>
@@ -36,7 +40,7 @@ The **Threat Actor Report** is designed to be an encyclopedia for the organizati
 
 The **Intrusion Analysis Report** is designed to be used in support of active hunting and incident response operations. This report should be treated as an iterative document that focuses more on speed to publication than completeness of information. Given the primary support to incident response teams, this analysis provides actionable indicators for analysts to search for in information systems. It is intended to provide tactical, real-time support to those trying to prevent harm to company systems.
 
-<table border="0" cellpadding="50">
+<table>
  <tr>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-IAReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/c0b6a968-507b-4e0f-98f4-6c783d45735b"></a>
@@ -57,7 +61,7 @@ The **Intrusion Analysis Report** is designed to be used in support of active hu
 
 The **Campaign Report** is designed to highlight new information related to a threat actor or capabilities. This should focus on new information and highlight how it poses a changed risk to your organization. This should not be an exhaustive product cataloguing all information about the topic, but rather a succinct report designed to convey a change in the status quo to the intended recipient. 
 
-<table border="0" cellpadding="50">
+<table>
  <tr>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-CampaignReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/1c0ffdaf-960d-45bc-8901-1416f735998e"></a>
@@ -78,7 +82,7 @@ The **Campaign Report** is designed to highlight new information related to a th
 
 The **Executive Report** is designed to inform senior decision makers about a particular risk. This should be focused on executive audiences and in support of strategic problems. It will focus on why and how, rather than what and when. This report will be devoid of technical details and appendices in support of long-form, narrative writing to enable better business decisions.  
 
-<table border="0" cellpadding="50">
+<table>
  <tr>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-ExecutiveReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/cfe21eb1-81cd-42a2-a0b7-62ea26d77dce"></a>
