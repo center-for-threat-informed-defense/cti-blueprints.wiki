@@ -23,11 +23,13 @@ You can choose to enter the data in manually or leverage one of our out-of-the-b
 
 *  The **CSV Upload Plugin** allows you to upload specific CSV files to automatically fill out the tables, reducing the burden on the analyst to manually add each data item in each row, which can be time exhaustive in a larger report. 
 
-<img width="1006" alt="Import from CSV - IOC Tables" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/ae40d32d-c58c-4580-96db-16de1077d6cf">
+* The **Attack Flow Plugin** allows you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, saving the analyst the time of manually filling it out.
+
+<img width="978" alt="Screen Shot 2023-06-09 at 12 22 58 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/383721e9-619d-4c82-a986-3d6179b7793e">
 
 * The **D3FEND Plugin** creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form.
 
-*The **Attack Flow Plugin** allows you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, saving the analyst the time of manually filling it out.
+<img width="926" alt="Screen Shot 2023-06-09 at 4 59 39 PM" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/6318bfed-b378-4e5d-9740-18902a85fbd4">
 
 The Authoring Tool also suggests entries from the drop-down lists as you type, saving the time of scrolling through long lists. 
 
