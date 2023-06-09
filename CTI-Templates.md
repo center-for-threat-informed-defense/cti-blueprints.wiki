@@ -20,12 +20,14 @@ The **Threat Actor Report** is designed to be an encyclopedia for the organizati
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-TAReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/939998bb-ab3e-4ed3-a480-f719ba08cc99"></a>
 
-   **Download template:** [CTID-TAReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-TAReportTemplate.docx)
+   **Download template:**<br>
+   [CTID-TAReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-TAReportTemplate.docx)
   </td>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Threat%20Actor%20Sample%20Report.pdf"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/8aab7026-8ae5-487c-b505-b9cbabf8eb2f"></a>
 
-   **Download sample report:** [CTID Threat Actor Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Threat%20Actor%20Sample%20Report.pdf)
+   **Download sample report:**<br>
+   [CTID Threat Actor Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Threat%20Actor%20Sample%20Report.pdf)
   </td>
  </tr>
 </table>
@@ -39,12 +41,14 @@ The **Intrusion Analysis Report** is designed to be used in support of active hu
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-IAReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/c0b6a968-507b-4e0f-98f4-6c783d45735b"></a>
 
-   **Download template:** [CTID-IAReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-IAReportTemplate.docx)
+   **Download template:**<br>
+   [CTID-IAReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-IAReportTemplate.docx)
   </td>
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Intrusion%20Analysis%20Sample%20Report.pdf"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/183002aa-2568-4b04-b78d-9e0f91c3ddd2"></a>
 
-   **Download sample report:** [CTID Intrusion Analysis Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Intrusion%20Analysis%20Sample%20Report.pdf)
+   **Download sample report:**<br>
+   [CTID Intrusion Analysis Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Intrusion%20Analysis%20Sample%20Report.pdf)
   </td>
  </tr>
 </table>
@@ -58,12 +62,14 @@ The **Campaign Report** is designed to highlight new information related to a th
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-CampaignReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/1c0ffdaf-960d-45bc-8901-1416f735998e"></a>
 
-   **Download template:** [CTID-CampaignReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-CampaignReportTemplate.docx)
+   **Download template:**<br>
+   [CTID-CampaignReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-CampaignReportTemplate.docx)
   </td>
   <td>
       <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Campaign%20Sample%20Report.pdf"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/847697b4-8678-407b-bd49-bbcf0cbd8c4f"></a>
 
-   **Download sample report:** [CTID Campaign Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Campaign%20Sample%20Report.pdf)
+   **Download sample report:**<br>
+   [CTID Campaign Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Campaign%20Sample%20Report.pdf)
   </td>
  </tr>
 </table>
@@ -77,12 +83,14 @@ The **Executive Report** is designed to inform senior decision makers about a pa
   <td>
    <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-ExecutiveReportTemplate.docx"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/cfe21eb1-81cd-42a2-a0b7-62ea26d77dce"></a>
 
-   **Download template:** [CTID-ExecutiveReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-ExecutiveReportTemplate.docx)
+   **Download template:**<br>
+   [CTID-ExecutiveReportTemplate.docx](https://github.com/center-for-threat-informed-defense/cti-blueprints/raw/main/templates/CTID-ExecutiveReportTemplate.docx)
   </td>
   <td>
       <a href="https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Executive%20Sample%20Report.pdf"><img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/ee946f86-49da-46b1-b5ae-20ac0a5ae8a1"></a>
 
-   **Download sample report:** [CTID Executive Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Executive%20Sample%20Report.pdf)
+   **Download sample report:**<br>
+   [CTID Executive Sample Report.pdf](https://github.com/center-for-threat-informed-defense/cti-blueprints/blob/main/samples/CTID%20Executive%20Sample%20Report.pdf)
   </td>
  </tr>
 </table>
