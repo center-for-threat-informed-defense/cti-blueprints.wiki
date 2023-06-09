@@ -9,10 +9,6 @@
 ## Suggested Plugins
 Here is a list of potential plugins that we believe would benefit the community. 
 
-* The **D3FEND Plugin** creates a link to the appropriate controls in D3FEND for each given TTP, removing the need to look up each D3FEND control and manually paste the link into the form. 
-
-* The **Attack Flow Plugin** allows you to upload an Attack Flow document to automatically populate a MITRE ATT&CK table, saving the analyst the time of manually filling it out. 
-
 * **OpenCTI Plugin** This plugin would create the ability to pull indicators directly from OpenCTI into the Authoring Tool. 
 
 * **Malware Analysis Plugin**
