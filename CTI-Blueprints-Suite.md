@@ -13,9 +13,7 @@ When you first open the Authoring Tool, you will see the SplashPage, which will 
 
 The template will be blank. Reference the associated CTI Blueprints template for guidance on how best to fill out the form. Keep in mind that almost all of the fields are optional, and fields you do not fill out will simply show up as null in the JSON output and can be further tailored in the Publishing tool. 
 
-<img width="1676" alt="Blank Campaign Form" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/df5baac3-065e-4f9c-aa16-c82d0ad5e6e6">
-
-
+<img width="1005" alt="Blank Campaign Form" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/b058a4b6-efc4-4a54-8491-9a36efd9ffc3">
 
 ### Choose How Data is Collected 
 
