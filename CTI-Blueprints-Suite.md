@@ -67,7 +67,7 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
  
 ![image](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/d69cce08-b678-4e19-a9a2-6e220c0d0d32)
 
-6) Next, the tool will prompt you to select any selections you would like to exclude from the report, or select only the sections you would like to include. You can also choose to publish all fields. 
+6) Next, the tool will prompt you to select any sections you would like to exclude from the report, or select only the sections you would like to include. You can also choose to publish all sections. 
 
 ![image](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/2177e968-6f80-44e4-973f-466a411fcd2f)
 
