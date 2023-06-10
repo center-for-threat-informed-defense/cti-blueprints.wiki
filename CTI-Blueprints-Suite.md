@@ -77,7 +77,7 @@ The CTI Blueprints Publishing tool allows analysts to select what data is used i
 
 ![image](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/104849589/1bbf66b3-679f-4d2b-8bf8-d566402bdb3f)
 
-8) The tool will publish your report and deposit it in the "output" file located within the "cti_publishing_tool" folder. 
+8) The tool will publish your report and deposit it in the "output" folder located within the "cti_publishing_tool". 
 
 
 
