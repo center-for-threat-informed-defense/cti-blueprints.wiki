@@ -49,7 +49,7 @@ Currently, the tool supports 7 unique field types:
     </tr>
 </table>
 
-## Rich Dropdown Support
+## Rich Dropdowns
 
 Nobody likes having to scroll through long dropdown lists looking for what they need. That’s why the Authoring Tool provides rich dropdown navigation and options filtering. Simply click on a dropdown and begin typing to filter the available options, scroll (or use the up/down arrow keys) to navigate, and click (or press *Enter*) on an option to select it.
 
