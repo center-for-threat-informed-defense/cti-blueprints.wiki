@@ -51,7 +51,19 @@ Choose your `.csv` file.
 
 ![csv_guide_5 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/20699d3d-682d-4387-9f53-4864a0396884)
 
-With that, your table will be automatically filled with the values from your CSV file.
+With that, your table will no be filled out with the values from your CSV file.
 
 ![csv_guide_6 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/59e6de3d-4e5c-46fc-99d2-db461106ec26)
 
+# D3FEND Plugin
+This plugin automatically creates a link to the appropriate controls in D3FEND for each given TTP. This plugin eliminates the need to look up each D3FEND control and manually paste the link into the form.
+
+## Using the Plugin
+
+Simply select any technique or sub-technique...
+
+![d3fend_guide_1 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/5b4e5e5a-1074-45ab-990b-27c89e36de8b)
+
+...and the D3FEND link will be automatically generated for you.
+
+![d3fend_guide_2 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/ab8c7b4b-6fa5-44ac-bec8-cdfd18e4710e)
