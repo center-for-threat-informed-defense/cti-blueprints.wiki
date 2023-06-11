@@ -5,8 +5,12 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 # Features
 The tool supports a growing number of features which make authoring reports quicker and easier.
 
-## Strictly Typed Fields
-To reduce input errors, the authoring tool limits each field to a specific data type. This ensures that number fields like *CVE Score* only receive a number, date fields like *Date Reported* only receive a date, and enumeration/dropdown fields like *Criticality* only receive one of the 5 Criticality classes.
+## Typed Fields
+To reduce input errors, the authoring tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values.
+
+<p align="center">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/596a03a9-0482-4e5b-bfe3-938ec5381161">
+</p>
 
 Currently, the tool supports 7 unique field types:
 
