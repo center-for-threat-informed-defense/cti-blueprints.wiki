@@ -1,4 +1,4 @@
-The **CTI Blueprints Authoring Tool** is a web-based application which allows you to easily author a CTI reports following one of the four CTI templates. To begin using the tool, simply download the [latest release](https://github.com/center-for-threat-informed-defense/cti-blueprints/releases), extract `cti-authoring-tool.zip` to a location of your choosing, and double click on `index.html`. This will open the editor in your computer's default web browser.
+The **CTI Blueprints Authoring Tool** is a web-based application which allows you to easily author a CTI report following one of the four CTI templates. To begin using the tool, simply download the [latest release](https://github.com/center-for-threat-informed-defense/cti-blueprints/releases), extract `cti-authoring-tool.zip` to a location of your choosing, and double click on `index.html`. This will open the editor in your computer's default web browser.
 
 ![interface](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/79d3b7e4-97c0-42a2-a0e7-8727a9b53a63)
 
@@ -30,7 +30,7 @@ The tool supports a growing number of features which make authoring reports quic
 ...
 
 # Plugins
-The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which extend its functionality. The Authoring Tool's plugin API supports a rich set of features which enable you to create virtually anything. With the Plugin API, you could write a plugin to upload a custom log file from your firewall and load it into table. Or, auto-recommend a... Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the [Developer's Guide]().
+The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's plugin API supports a rich set of features which enable you to create virtually any behaviors. With the Plugin API, you could write a plugin to upload a custom log file from your firewall into an IOC table. Or, auto-recommend a report number according to your organization's standards. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the [Developer's Guide]().
 
 ## Attack Flow Plugin
 This plugin enables you to upload a published Attack Flow document (where applicable) to automatically populate MITRE ATT&CK tactics, techniques, and sub-techniques. It is particularly useful when you already have an existing Attack Flow built out and want to included a list of TTPs in your report. 
@@ -64,7 +64,7 @@ First, copy the name of each field you want to populate into a spreadsheet edito
 
 Proceed to fill out the table with one entry per line.
 
-![csv_guide_2 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/1383b5cd-3787-4176-a70e-7da780e96f79)
+![csv_guide_2 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/a057bc66-bd9c-4269-9dc1-e14d7498d1cf)
 
 Save the file as a `.csv` file.
 
