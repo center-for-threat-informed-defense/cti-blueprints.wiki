@@ -6,7 +6,7 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 The tool supports a growing number of features which make authoring reports quicker and easier.
 
 ## Typed Fields
-To reduce input errors, the authoring tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values.
+To avoid input errors, the authoring tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values. Strictly typed fields are designed to guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
 
 <p align="center">
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/596a03a9-0482-4e5b-bfe3-938ec5381161">
@@ -14,18 +14,18 @@ To reduce input errors, the authoring tool limits each field to a specific data 
 
 Currently, the tool supports 7 unique field types:
 
-<table align="center">
+<table align="center" style="margin: 20px 0px;">
     <tr>
         <th>Type</th>
-        <th>Example</th>
+        <th>Examples</th>
     </tr>
     <tr>
-        <td>String</td>
-        <td><code>"Any text is a string."</code>, <code>"You can write anything in a string."</code></td>
+        <td>Text</td>
+        <td><code>Hello World</code>, <code>You can write anything</code>, <code>Your text here</code></td>
     </tr>
     <tr>
         <td>Integer</td>
-        <td><code>1</code>, <code>12</code>, <code>32</code>, <code>100</code></td>
+        <td><code>1</code>, <code>12</code>, <code>100</code></td>
     </tr>
     <tr>
         <td>Float</td>
@@ -49,8 +49,6 @@ Currently, the tool supports 7 unique field types:
     </tr>
 </table>
 
-Strictly typed fields are designed to help guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
-
 ## Rich Dropdown Support
 
 Nobody likes having to scroll through long dropdown lists looking for what they need. That’s why the Authoring Tool provides rich dropdown navigation and options filtering. Simply click on a dropdown and begin typing to filter the available options, scroll (or use the up/down arrow keys) to navigate, and click (or press *Enter*) on an option to select it.
@@ -58,6 +56,10 @@ Nobody likes having to scroll through long dropdown lists looking for what they 
 <p align="center">
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/f9ee3ab1-ad51-431d-b724-7dc574988e5e">
 </p>
+
+## Table Reordering, Duplicating, and Deleting
+
+...
 
 ## Multi-Page Editing
 
@@ -67,9 +69,7 @@ Nobody likes having to scroll through long dropdown lists looking for what they 
 
 ...
 
-## Table Sorting, Reordering, Duplicating, and Deleting
 
-...
 
 ## Undo & Redo
 
