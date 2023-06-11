@@ -39,7 +39,9 @@ This plugin enables you to upload a published Attack Flow document (where applic
 
 If you haven't already, open an Attack Flow Builder file (`.afb`) in the [Attack Flow Builder](https://center-for-threat-informed-defense.github.io/attack-flow/ui/). Under `File` select `Publish Attack Flow` to save the published Attack Flow file.
 
-![attack_flow_guide_2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/b76aa254-ecb6-4ec4-b079-6e299fcdd8ea)
+<p align="center">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/b76aa254-ecb6-4ec4-b079-6e299fcdd8ea">
+</p>
 
 Back in the Authoring Tool, select `Import from Attack Flow` on any field that supports the plugin.
 
