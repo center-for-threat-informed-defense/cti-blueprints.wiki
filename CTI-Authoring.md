@@ -76,7 +76,7 @@ Nobody likes having to scroll through long dropdown lists looking for what they 
 ...
 
 # Plugins
-The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's plugin API supports a rich set of features which enable you to create virtually any behaviors. With the Plugin API, you could write a plugin to upload a custom log file from your firewall into an IOC table. Or, auto-recommend a report number according to your organization's standards. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the [Developer's Guide]().
+The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you could write a plugin to upload a custom log file from your firewall into an IOC table. Or, auto-recommend a report number according to your organization's standards. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the [Developer's Guide]().
 
 ## Attack Flow Plugin
 This plugin enables you to upload a published Attack Flow document (where applicable) to automatically populate MITRE ATT&CK tactics, techniques, and sub-techniques. It is particularly useful when you already have an existing Attack Flow built out and want to included a list of TTPs in your report. 
@@ -149,7 +149,7 @@ With that, your table will now be filled out with the values from your CSV file.
 </p>
 
 ## D3FEND Plugin
-This plugin automatically creates a link to the appropriate controls in D3FEND for each given TTP. This plugin eliminates the need to look up each D3FEND control and manually paste the link into the form.
+This plugin automatically creates a link to the appropriate controls in D3FEND for each given TTP. This plugin eliminates the need to look up each D3FEND control and manually paste the link in yourself.
 
 ### Using the Plugin
 
