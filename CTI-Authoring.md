@@ -2,8 +2,16 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 
 ![interface](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/79d3b7e4-97c0-42a2-a0e7-8727a9b53a63)
 
+# Features
+The tool supports a growing number of features which make authoring reports quicker and easier.
+
+## Rich Dropdown Support
+
+
+
+
 # Plugins
-The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which extend its functionality. Currently, the tool comes pre-installed with 3 major plugins.
+The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which extend its functionality. Currently, the tool comes pre-installed with 3 plugins.
 
 # Attack Flow Plugin
 This plugin enables you to upload a published Attack Flow document (where applicable) to automatically populate MITRE ATT&CK tactics, techniques, and sub-techniques. It is particularly useful when you already have an existing Attack Flow built out and want to included a list of TTPs in your report. 
@@ -14,7 +22,7 @@ If you haven't already, open an Attack Flow Builder file (`.afb`) in the [Attack
 
 ![attack_flow_guide_2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/b76aa254-ecb6-4ec4-b079-6e299fcdd8ea)
 
-From there, select `Import from Attack Flow` on any field that supports the plugin.
+Back in the Authoring Tool, select `Import from Attack Flow` on any field that supports the plugin.
 
 ![attack_flow_guide_2 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/34de36e5-3b45-416f-9b31-a0772ed7489b)
 
@@ -33,7 +41,7 @@ This plugin enables you automatically populate any table with a CSV (Comma Separ
 
 First, copy the name of each field you want to populate into a spreadsheet editor of your choosing. Each field should be given its own column.
 
-![csv_guide_1 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/f21b7c20-1526-4f31-8525-4109c9e4fd3b)
+![csv_guide_1 5 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/b23fd8f9-bba5-455c-b995-b565eee6188b)
 
 Proceed to fill out the table with one entry per line.
 
@@ -51,9 +59,9 @@ Choose your `.csv` file.
 
 ![csv_guide_5 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/20699d3d-682d-4387-9f53-4864a0396884)
 
-With that, your table will no be filled out with the values from your CSV file.
+With that, your table will now be filled out with the values from your CSV file.
 
-![csv_guide_6 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/59e6de3d-4e5c-46fc-99d2-db461106ec26)
+<img width="" src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/59e6de3d-4e5c-46fc-99d2-db461106ec26">
 
 # D3FEND Plugin
 This plugin automatically creates a link to the appropriate controls in D3FEND for each given TTP. This plugin eliminates the need to look up each D3FEND control and manually paste the link into the form.
@@ -64,6 +72,6 @@ Simply select any technique or sub-technique...
 
 ![d3fend_guide_1 2](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/5b4e5e5a-1074-45ab-990b-27c89e36de8b)
 
-...and the D3FEND link will be automatically generated for you.
+...and the D3FEND link will automatically populate for you.
 
 ![d3fend_guide_2 1](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/ab8c7b4b-6fa5-44ac-bec8-cdfd18e4710e)
