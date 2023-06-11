@@ -5,15 +5,61 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 # Features
 The tool supports a growing number of features which make authoring reports quicker and easier.
 
+## Strictly Typed Fields
+To reduce input errors, the authoring tool limits each field to a specific data type. This ensures that number fields like *CVE Score* only receive a number, date fields like *Date Reported* only receive a date, and enumeration/dropdown fields like *Criticality* only receive one of the 5 Criticality classes.
+
+Currently, the tool supports 7 unique field types:
+
+<table align="center">
+    <tr>
+        <th>Type</th>
+        <th>Example</th>
+    </tr>
+    <tr>
+        <td>String</td>
+        <td><code>"Any text is a string."</code>, <code>"You can write anything in a string."</code></td>
+    </tr>
+    <tr>
+        <td>Integer</td>
+        <td><code>1</code>, <code>12</code>, <code>32</code>, <code>100</code></td>
+    </tr>
+    <tr>
+        <td>Float</td>
+        <td><code>0.5</code>, <code>1.333</code>, <code>37.2</code></td>
+    </tr>
+    <tr>
+        <td>Date</td>
+        <td><code>Jun 11, 2023</code>, <code>May 2, 2023</code>, <code>Apr 12, 2023</code></td>
+    </tr>
+    <tr>
+        <td>Time</td>
+        <td><code>01:00</code>, <code>12:05</code>, <code>22:30</code></td>
+    </tr>
+    <tr>
+        <td>Date + Time</td>
+        <td><code>Jun 11, 2023 - 01:00</code> <code>May 2, 2023 - 12:05</code>, <code>Apr 12, 2023 - 22:30</code></td>
+    </tr>
+    <tr>
+        <td>Enumeration</td>
+        <td><code>['Yes', 'Maybe', 'No']</code>, <code>['True', 'False']</code>, <code>['Great', 'Good', 'Fair', 'Bad']</code></td>
+    </tr>
+</table>
+
+Strictly typed fields are designed to help guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
+
+## Rich Dropdown Support
+
+Nobody likes having to scroll through long dropdown lists looking for what they need. That’s why the Authoring Tool provides rich dropdown navigation and options filtering. Simply click on a dropdown and begin typing to filter the available options, scroll or use the arrow keys to navigate through the options, and click or press *Enter* on an option to select it.
+
+<p align="center">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/f9ee3ab1-ad51-431d-b724-7dc574988e5e">
+</p>
+
 ## Multi-Page Editing
 
 ...
 
 ## File Saving and Opening
-
-...
-
-## Rich Dropdown Support
 
 ...
 
