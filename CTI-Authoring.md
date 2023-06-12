@@ -1,6 +1,8 @@
 The **CTI Blueprints Authoring Tool** is a web-based application which allows you to author a CTI report following one of the four CTI templates. To begin using the tool, simply download the [latest release](https://github.com/center-for-threat-informed-defense/cti-blueprints/releases), extract `cti-authoring-tool.zip` to a location of your choosing, and double click on `index.html`. This will open the editor in your computer's default web browser.
 
-![interface](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/79d3b7e4-97c0-42a2-a0e7-8727a9b53a63)
+<p align="center">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/2b58567f-7480-4fef-9cb7-89b06dbe71b1">
+</p>
 
 # Features
 The Authoring Tool supports a growing number of features which make authoring reports quicker and simpler.
