@@ -13,7 +13,7 @@ pip install -r requirements.txt
 This library will not work without the following libraries:
 liquid, htmldocx, docx2pdf
 
-## Functionality, features
+## Features
 * Incremental guided command line interface for users unfamiliar with Python scripts.
 * Command line arguments skip the interface for users experienced with Python scripts.
 * Users are able to select specified categories for publication, or exclude specified categories from publication.
