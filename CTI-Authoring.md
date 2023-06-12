@@ -159,7 +159,7 @@ Choose your `.csv` file.
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/20699d3d-682d-4387-9f53-4864a0396884">
 </p>
 
-And with that, your table will now be filled out with the values from your CSV file.
+And with that, your table will now be filled out with the entries from your CSV file.
 
 <p align="center">
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/35ef27a9-842c-41d5-8aa1-4874197a4f59">
