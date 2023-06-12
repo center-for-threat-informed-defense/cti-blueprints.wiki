@@ -110,19 +110,19 @@ If you haven't already, open an Attack Flow Builder file (`.afb`) in the [Attack
 Back in the Authoring Tool, select `Import from Attack Flow` on any field that supports the plugin.
 
 <p align="center">
-<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/34de36e5-3b45-416f-9b31-a0772ed7489b">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/24ab2ad2-eecb-440d-b117-2ed90c6462e4">
 </p>
 
 Choose your published Attack Flow File (`.json`).
 
 <p align="center">
-<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/92a3679c-ed55-4e60-948d-5cdf5630fc2a">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/e699bb99-6c52-4172-a690-54bb3e5a9f2d">
 </p>
 
 And just like that, the plugin automatically populates a list of tactics, techniques, and sub-techniques.
 
 <p align="center">
-<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/9fe0f203-2dd9-4774-a4c5-be99a158ffe6">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/4ad5fde7-f67b-4df8-a784-1be3c08a2717">
 </p>
 
 ## Import CSV Plugin
