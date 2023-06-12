@@ -54,7 +54,7 @@ Currently, the tool supports 7 unique field types:
 Nobody likes having to scroll through long dropdown lists looking for what they need. That’s why the Authoring Tool provides rich dropdown navigation and options filtering. Simply click on a dropdown and begin typing to filter the available options, scroll (or use the up/down arrow keys) to navigate, and click (or press *Enter*) on an option to select it.
 
 <p align="center">
-<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/f9ee3ab1-ad51-431d-b724-7dc574988e5e">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/cfe0f240-96c0-465d-a443-fe816748e580">
 </p>
 
 ## Table Reordering, Duplicating, and Deleting
