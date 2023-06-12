@@ -71,7 +71,7 @@ The Authoring Tool keeps a complete history of all the changes you make to a doc
 
 ## File Saving and Opening
 
-Whether you’ve finished your report or want to come back to it later, select `File > Save` (or use the shortcut `Ctrl + S`) to save a copy of the report to your computer. The Authoring Tool will download a JSON file which is easily parsed by other applications including the CTI Blueprints Publishing Tool. If you want to edit a previously saved document, select `File > Open File…` (or use the shortcut `Ctrl + O`), choose the previously saved JSON file, and pick up right where you left off. 
+Whether you’ve finished your report or want to come back to it later, select `File > Save` (or use the shortcut `Ctrl + S`) to save a copy of the report to your computer. The Authoring Tool will download a JSON file which is easily parsed by other applications including the **CTI Blueprints Publishing Tool**. If you want to edit a previously saved document, select `File > Open File…` (or use the shortcut `Ctrl + O`), choose the previously saved JSON file, and pick up right where you left off. 
 
 <p align="center">
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/0d7c3b9d-23f2-4b47-aaac-439b9cc22a3f">
