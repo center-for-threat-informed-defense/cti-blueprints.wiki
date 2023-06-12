@@ -67,7 +67,7 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 
 ## Undo & Redo
 
-...
+The Authoring Tool keeps a complete history of all the alterations made to your document. If you’ve made a mistake or want to go back to an earlier version, simply select `Edit > Undo` or use the shortcut `Ctrl + Z`. Alternatively, if you’ve undone too much and want to advanced forward through the edit history, simply select `Edit > Redo` or use the shortcut `Ctrl + Y`.
 
 ## File Saving and Opening
 
@@ -79,7 +79,7 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 
 ## Fullscreen Mode
 
-...
+Looking to expand your editing experience? Select `View > Fullscreen` to put the editor into Fullscreen mode.
 
 # Plugins
 The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you could write a plugin to upload a custom log file from your firewall into an IOC table, auto-recommend a report number according to your organization's policies, or.... Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the [Developer's Guide]().
