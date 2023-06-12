@@ -6,11 +6,9 @@ The easiest way to get started is to run the authoring tool in your browser–no
 
 [![button](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/7df15605-27a6-451e-ae42-fff2c89a8bba)](https://center-for-threat-informed-defense.github.io/cti-blueprints/)
 
-For advanced users who want to run the tool locally, download the [latest release](https://github.com/center-for-threat-informed-defense/cti-blueprints/releases), extract `cti_authoring_tool.zip` to a location of your choosing, and double click on `index.html` to open the tool in you web browser.
+![Screenshot 2023-06-12 at 9 44 15 AM](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/320904/2c25ab36-e84d-496d-a8dd-75ed64e81111)
 
-<p align="center">
-<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/d48e07e7-07a5-4a0d-b487-9843ab469fe8">
-</p>
+For advanced users who want to run the tool locally, download the [latest release](https://github.com/center-for-threat-informed-defense/cti-blueprints/releases), extract `cti_authoring_tool.zip` to a location of your choosing, and double click on `index.html` to open the tool in you web browser.
 
 # Features
 
