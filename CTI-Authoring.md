@@ -3,7 +3,7 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 ![interface](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/79d3b7e4-97c0-42a2-a0e7-8727a9b53a63)
 
 # Features
-The Authoring Tool supports a growing number of features which make authoring reports quicker and easier.
+The Authoring Tool supports a growing number of features which make authoring reports quicker and simpler.
 
 ## Typed Fields
 To help avoid input errors, the authoring tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values. Strictly typed fields are designed to guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
@@ -67,11 +67,10 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 
 ## Undo & Redo
 
-The Authoring Tool keeps a complete history of all the alterations made to your document. If you’ve made a mistake or want to go back to an earlier version, simply select `Edit > Undo` or use the shortcut `Ctrl + Z`. Alternatively, if you’ve undone too much and want to advanced forward through the edit history, simply select `Edit > Redo` or use the shortcut `Ctrl + Y`.
+The Authoring Tool keeps a complete history of all the alterations you make to a document. If you’ve made a mistake or want to go back to an earlier version, simply go to `Edit > Undo` (or use the shortcut `Ctrl + Z`). Alternatively, if you’ve undone too much and want to advance forward through the edit history, simply go to `Edit > Redo` (or use the shortcut `Ctrl + Y`).
 
 ## File Saving and Opening
-
-...
+Whether you’ve finished your report or want to come back to it later, select `File > Save` (or use the shortcut `Ctrl + S`) to save a copy of the report to your computer. The Authoring Tool will download a JSON file which is easily parsed by other applications, including the CTI Blueprints Publishing Tool. If you want to edit a previously saved document, select `File > Open File…` (or use the shortcut `Ctrl + O`), choose the previously exported JSON file, and pick up right where you left off. 
 
 ## Multi-Page Editing
 
