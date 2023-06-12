@@ -81,6 +81,10 @@ Whether you’ve finished your report or want to come back to it later, select `
 
 You can switch between multiple documents in the editor by using the tabs at the bottom of the application. These tabs allow you to choose which document to focus on and close documents you are no longer using.
 
+<p align="center">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/12ed116a-e397-4b6a-b951-6f7b112c8863">
+</p>
+
 ## Fullscreen Mode
 
 Looking to expand your editing experience? Select `View > Fullscreen` to put the editor into Fullscreen mode.
