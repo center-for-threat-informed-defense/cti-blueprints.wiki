@@ -3,7 +3,7 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 ![interface](https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/79d3b7e4-97c0-42a2-a0e7-8727a9b53a63)
 
 # Features
-The tool supports a growing number of features which make authoring reports quicker and easier.
+The Authoring Tool supports a growing number of features which make authoring reports quicker and easier.
 
 ## Typed Fields
 To help avoid input errors, the authoring tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values. Strictly typed fields are designed to guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
@@ -59,13 +59,13 @@ Nobody likes having to scroll through long dropdown lists looking for what they 
 
 ## Table Reordering, Duplicating, and Deleting
 
-When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder, and delete rows with a click. This is especially useful when managing sophisticated tables which can sometimes contain 5-7 fields per row.
+When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder, and delete rows with a click. This is especially useful when managing sophisticated tables which may contain anywhere from 5 to 7 fields per row.
 
 <p align="center">
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/edc13a00-f023-4070-9839-2080a36ee07d">
 </p>
 
-## Multi-Page Editing
+## Undo & Redo
 
 ...
 
@@ -73,9 +73,7 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 
 ...
 
-
-
-## Undo & Redo
+## Multi-Page Editing
 
 ...
 
