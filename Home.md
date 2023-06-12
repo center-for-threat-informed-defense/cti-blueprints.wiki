@@ -111,7 +111,7 @@ To download templates and sample reports, see: [CTI Templates](https://github.co
 Here are a few ways for you to learn more and get started with CTI Blueprints. 
 
 1. **Check out the [templates and sample reports](https://github.com/center-for-threat-informed-defense/cti-blueprints/wiki/CTI-Templates).** Reviewing the templates and their baked-in guidance is a great place to start learning about CTI Blueprints. Each template has an accompanying sample report to demonstrate how the published report could look. 
-2. **Create your own report.** Use the provided Microsoft Word templates or use the web-based [Authoring Tool](https://center-for-threat-informed-defense.github.io/cti-blueprints/).
+2. **Create your own report.** Use the provided Microsoft Word templates or use the web-based [Authoring Tool](https://github.com/center-for-threat-informed-defense/cti-blueprints/wiki/Authoring-Tool).
 3. **Tell us what you think.** Find us [on LinkedIn](https://www.linkedin.com/showcase/center-for-threat-informed-defense/) or email us at ctid@mitre-engenuity.org and let us know how you're using CTI Blueprints and what ideas you have to improve it. 
 4. **Spread the word!** Our goal is to increase adoption of CTI Blueprints in the community and have analysts integrate it into their production workflow. CTI Blueprints is open-source, so go ahead and share it in your professional network! 
 
