@@ -104,6 +104,8 @@ The **Campaign Report** is designed to highlight new information related to a th
 ## Inform
 The **Executive Report** is designed to inform senior decision makers about a particular risk. This should be focused on executive audiences and in support of strategic problems. It will focus on why and how, rather than what and when. This report will be devoid of technical details and appendices in support of long-form, narrative writing to enable better business decisions.  
 
+To download templates and sample reports, see: [CTI Templates](https://github.com/center-for-threat-informed-defense/cti-blueprints/wiki/CTI-Templates).
+
 # Get Started
 
 Here are a few ways for you to learn more and get started with CTI Blueprints. 
