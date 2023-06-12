@@ -70,6 +70,7 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 The Authoring Tool keeps a complete history of all the changes you make to a document. If you’ve made a mistake or want to go back to an earlier version, simply go to `Edit > Undo` (or use the shortcut `Ctrl + Z`). Alternatively, if you’ve undone too much and want to advance forward through the edit history, simply go to `Edit > Redo` (or use the shortcut `Ctrl + Y`).
 
 ## File Saving and Opening
+
 Whether you’ve finished your report or want to come back to it later, select `File > Save` (or use the shortcut `Ctrl + S`) to save a copy of the report to your computer. The Authoring Tool will download a JSON file which is easily parsed by other applications including the CTI Blueprints Publishing Tool. If you want to edit a previously saved document, select `File > Open File…` (or use the shortcut `Ctrl + O`), choose the previously saved JSON file, and pick up right where you left off. 
 
 ## Multi-Page Editing
@@ -81,10 +82,12 @@ Whether you’ve finished your report or want to come back to it later, select `
 Looking to expand your editing experience? Select `View > Fullscreen` to put the editor into Fullscreen mode.
 
 # Plugins
-The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you could write a plugin to upload a custom log file from your firewall into an IOC table, auto-recommend a report number according to your organization's policies, or.... Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the [Developer's Guide]().
+
+The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's Plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you can write a plugin to upload a log file from your firewall into an _IOC Table_; auto-recommend a _Report Number_ according to your organization's policies; or provide feedback when the _Executive Summary_ fails to meet specific requirements. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins for the Authoring Tool, refer to the Developer's Guide.
 
 ## Attack Flow Plugin
-This plugin enables you to upload a published Attack Flow document (where applicable) to automatically populate MITRE ATT&CK tactics, techniques, and sub-techniques. It is particularly useful when you already have an existing Attack Flow built out and want to included a list of TTPs in your report. 
+
+This plugin enables you to upload a published Attack Flow document (where applicable) to automatically populate MITRE ATT&CK tactics, techniques, and sub-techniques. It is particularly useful when you already have an existing Attack Flow built out and want to include a list of TTPs in your report.  
 
 ### Using the Plugin
 
@@ -113,6 +116,7 @@ And just like that, the plugin automatically populates a list of tactics, techni
 </p>
 
 ## Import CSV Plugin
+
 This plugin automatically populates any table with a CSV (Comma Separated Value) file. It is particularly useful when you have pre-exiting data already available and want to incorporate it into the document.
 
 ### Using the Plugin
