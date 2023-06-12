@@ -62,7 +62,7 @@ Nobody likes having to scroll through long dropdown lists looking for what they 
 When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder, and delete rows with a click. This is especially useful when managing sophisticated tables which may contain anywhere from 5 to 7 fields per row.
 
 <p align="center">
-<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/edc13a00-f023-4070-9839-2080a36ee07d">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/ab1f5fd5-8580-4986-be03-a1d994b5bf85">
 </p>
 
 ## Undo & Redo
