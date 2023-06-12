@@ -84,7 +84,9 @@ The CTI Blueprints Suite of tools reduces manual processes through a set of plug
 
 The CTI Blueprints templates were designed to enable the CTI teams to provide their customers the data they need when they need it. For example, the Intrusion Analysis template was built so that CTI teams can provide more tactical information faster to the Incident Response (IR) team, which is typically a fast-moving unit. We designed the template in the hope of increased dialogue between IR and CTI teams, with the CTI team providing net new information to enable intel-led detection and reduce the burden on the IR team. The Executive template was designed to provide executives with the information they need to make decisions in a format that is easily digested by them. 
 
-![image](https://user-images.githubusercontent.com/104849589/235797611-b15055b8-6d62-4a85-b428-84cc777264ae.png)
+<p align="center">
+<img src="https://user-images.githubusercontent.com/104849589/235797611-b15055b8-6d62-4a85-b428-84cc777264ae.png">
+</p>
 
 # Which Template Should I Use?
 
