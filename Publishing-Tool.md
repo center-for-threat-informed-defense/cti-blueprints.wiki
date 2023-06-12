@@ -1,7 +1,7 @@
 # cti-publishing-tool
 
 ## Purpose
-The purpose of this directory is to convert JSON exports from the CTI Authoring Tool into common formats for distribution or storage. Currently available formats are: Microsoft Word DOCX and PDF. Additionally, a HTML file is generated if users wish to convert reports independently.
+The purpose of this directory is to convert JSON exports from the CTI Authoring Tool into common formats for distribution or storage. Currently available formats are: Microsoft Word DOCX and PDF.
 
 ## Project setup
 Run all commands in the publishing folder.
