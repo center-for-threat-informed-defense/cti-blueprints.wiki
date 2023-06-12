@@ -8,9 +8,17 @@ The **CTI Blueprints Authoring Tool** is a web-based application which allows yo
 
 The Authoring Tool supports a growing number of features which make authoring reports quicker and simpler.
 
+## Splash Page
+
+Anytime you open the application, the splash page will aid you in choosing the template that suits your current requirements. This page also allows you to open previously saved reports.
+
+<p align="center">
+<img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/dbb1be2d-0046-4548-91dd-bc4fe37edc74">
+</p>
+
 ## Typed Fields
 
-To help avoid input errors, the authoring tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values. Strictly typed fields are designed to guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
+To help avoid input errors, the Authoring Tool limits each field to a specific data type. This ensures that date fields like *Date Reported* only receive a date, number fields like *CVE Score* only receive a number, and enumeration fields like *Patch Available* only receive one of two values. Strictly typed fields are designed to guide your authoring process and prevent you from making simple mistakes and easy-to-miss typos.
 
 <p align="center">
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/596a03a9-0482-4e5b-bfe3-938ec5381161">
@@ -95,7 +103,7 @@ Looking to expand your editing experience? Select `View > Fullscreen` to put the
 
 # Plugins
 
-The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the authoring tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's Plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you can write a plugin to upload a log file from your firewall into an _IOC Table_; auto-recommend a _Report Number_ according to your organization's policies; or provide feedback when the _Executive Summary_ fails to meet specific requirements. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins, refer to the Developer's Guide.
+The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the Authoring Tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's Plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you can write a plugin to upload a log file from your firewall into an _IOC Table_; auto-recommend a _Report Number_ according to your organization's policies; or provide feedback when the _Executive Summary_ fails to meet specific requirements. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins, refer to the Developer's Guide.
 
 ## Attack Flow Plugin
 
