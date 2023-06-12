@@ -67,7 +67,7 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 
 ## Undo & Redo
 
-The Authoring Tool keeps a complete history of all the alterations you make to a document. If you’ve made a mistake or want to go back to an earlier version, simply go to `Edit > Undo` (or use the shortcut `Ctrl + Z`). Alternatively, if you’ve undone too much and want to advance forward through the edit history, simply go to `Edit > Redo` (or use the shortcut `Ctrl + Y`).
+The Authoring Tool keeps a complete history of all the changes you make to a document. If you’ve made a mistake or want to go back to an earlier version, simply go to `Edit > Undo` (or use the shortcut `Ctrl + Z`). Alternatively, if you’ve undone too much and want to advance forward through the edit history, simply go to `Edit > Redo` (or use the shortcut `Ctrl + Y`).
 
 ## File Saving and Opening
 Whether you’ve finished your report or want to come back to it later, select `File > Save` (or use the shortcut `Ctrl + S`) to save a copy of the report to your computer. The Authoring Tool will download a JSON file which is easily parsed by other applications including the CTI Blueprints Publishing Tool. If you want to edit a previously saved document, select `File > Open File…` (or use the shortcut `Ctrl + O`), choose the previously saved JSON file, and pick up right where you left off. 
