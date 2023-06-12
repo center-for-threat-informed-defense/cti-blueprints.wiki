@@ -65,7 +65,7 @@ When it comes to tables, the Authoring Tool makes it easy to duplicate, reorder,
 <img src="https://github.com/center-for-threat-informed-defense/cti-blueprints/assets/79934822/ab1f5fd5-8580-4986-be03-a1d994b5bf85">
 </p>
 
-## Undo & Redo
+## Undo and Redo
 
 The Authoring Tool keeps a complete history of all the changes you make to a document. If you’ve made a mistake or want to go back to an earlier version, simply go to `Edit > Undo` (or use the shortcut `Ctrl + Z`). Alternatively, if you’ve undone too much and want to advance forward through the edit history, simply go to `Edit > Redo` (or use the shortcut `Ctrl + Y`).
 
