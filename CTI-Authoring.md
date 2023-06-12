@@ -75,7 +75,7 @@ Whether you’ve finished your report or want to come back to it later, select `
 
 ## Multi-Page Editing
 
-...
+You can switch between multiple documents in the editor by using the tabs at the bottom of the application. These tabs allow you to choose which document to focus on and close documents you’re no longer using.
 
 ## Fullscreen Mode
 
