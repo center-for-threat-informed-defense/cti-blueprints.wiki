@@ -109,7 +109,7 @@ Looking to expand your editing experience? Select `View > Fullscreen` to put the
 
 # Plugins
 
-The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the Authoring Tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's Plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you can write a plugin to upload a log file from your firewall into an _IOC Table_; auto-recommend a _Report Number_ according to your organization's policies; or provide feedback when the _Executive Summary_ fails to meet specific requirements. Currently, the tool comes pre-installed with 3 plugins out-of-the-box. If you're interested in writing your own plugins, refer to the Developer's Guide.
+The Authoring Tool is designed to be extendable to suit your unique requirements. To that end, the Authoring Tool allows you to install custom plugins which enhance its functionality. The Authoring Tool's Plugin API supports a wide range of features which makes it easy to craft custom behaviors. With the Plugin API, you can write a plugin to upload a log file from your firewall into an _IOC Table_; auto-recommend a _Report Number_ according to your organization's policies; or provide feedback when the _Executive Summary_ fails to meet specific requirements. Currently, the tool comes pre-installed with 3 plugins out-of-the-box.
 
 ## Attack Flow Plugin
 
